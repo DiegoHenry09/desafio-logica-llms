@@ -5,10 +5,10 @@ Olá, [Nome do supervisor].
 Segue a entrega do desafio de Lógica de Programação com LLMs.
 
 Repositório:  
-[link do GitHub]
+https://github.com/DiegoHenry09/desafio-logica-llms
 
 Apresentação publicada:  
-[link do GitHub Pages]
+https://diegohenry09.github.io/desafio-logica-llms/
 
 O projeto contém duas apresentações HTML:
 

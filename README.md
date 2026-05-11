@@ -8,7 +8,7 @@ panorama de linguagens e comparação prática entre duas LLMs.
 Depois de publicar no GitHub Pages, abra sempre pelo portal:
 
 ```text
-https://SEU_USUARIO.github.io/NOME_DO_REPOSITORIO/
+https://diegohenry09.github.io/desafio-logica-llms/
 ```
 
 O arquivo de entrada é `index.html`.
@@ -63,10 +63,10 @@ Depois habilite:
 Settings > Pages > Build and deployment > Deploy from a branch > main / root
 ```
 
-O GitHub Pages normalmente publica em:
+O GitHub Pages desta entrega publica em:
 
 ```text
-https://SEU_USUARIO.github.io/desafio-logica-llms/
+https://diegohenry09.github.io/desafio-logica-llms/
 ```
 
 ## Mensagem de entrega
