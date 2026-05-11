@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ocidente/Codex - Lógica de Programação</title>
+    <link rel="stylesheet" href="../assets/site.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="deck-body">
+    <header class="deck-header">
+      <a class="deck-home" href="../index.html">Desafio LLMs</a>
+      <nav aria-label="Slides da apresentação">
+        <a href="#slide-01">Início</a>
+        <a href="#slide-04">Conceitos</a>
+        <a href="#slide-10">Linguagens</a>
+        <a href="#slide-18">LLM</a>
+        <a href="../oriente/index.html">Oriente/Qwen</a>
+      </nav>
+    </header>
+
+    <main class="deck">
+      <section class="slide cover" id="slide-01">
+        <div>
+          <p class="slide-kicker">Versão Ocidente - Codex</p>
+          <h1>Lógica de programação e panorama de linguagens</h1>
+          <p>
+            Uma explicação didática sobre como transformar problemas em passos,
+            dados e decisões, com apoio crítico de uma LLM ocidental.
+          </p>
+          <div class="slide-actions">
+            <a href="#slide-02">Começar</a>
+            <a href="../documentacao/index.html">Processo</a>
+          </div>
+        </div>
+        <div class="cover-visual" aria-hidden="true">
+          <span class="shape circle"></span>
+          <span class="shape diamond"></span>
+          <span class="shape square"></span>
+          <code>se condição:<br>  execute()</code>
+        </div>
+      </section>
+
+      <section class="slide" id="slide-02">
+        <p class="slide-number">02</p>
+        <h2>O que vamos construir na cabeça de quem assiste</h2>
+        <div class="three-columns">
+          <article>
+            <h3>1. Raciocínio</h3>
+            <p>Programar é descrever uma solução de forma precisa o bastante para uma máquina executar.</p>
+          </article>
+          <article>
+            <h3>2. Ferramentas</h3>
+            <p>Variáveis, tipos, controle, funções e estruturas de dados são peças para organizar esse raciocínio.</p>
+          </article>
+          <article>
+            <h3>3. Linguagens</h3>
+            <p>Cada linguagem favorece certos estilos, comunidades e problemas. Não existe uma vencedora universal.</p>
+          </article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-01">Voltar</a><a href="#slide-03">Próximo</a></nav>
+      </section>
+
+      <section class="slide split-slide" id="slide-03">
+        <div>
+          <p class="slide-number">03</p>
+          <h2>Lógica de programação é uma forma de explicar uma solução</h2>
+          <p>
+            Antes de escolher uma linguagem, precisamos entender o problema:
+            quais dados entram, quais regras transformam esses dados e qual saída
+            prova que a solução funcionou.
+          </p>
+        </div>
+        <div class="formula-card">
+          <span>Entrada</span>
+          <strong>+</strong>
+          <span>Regras</span>
+          <strong>+</strong>
+          <span>Passos</span>
+          <strong>=</strong>
+          <span>Saída</span>
+        </div>
+        <nav class="slide-nav"><a href="#slide-02">Voltar</a><a href="#slide-04">Próximo</a></nav>
+      </section>
+
+      <section class="slide" id="slide-04">
+        <p class="slide-number">04</p>
+        <h2>Variáveis guardam valores com intenção</h2>
+        <p>
+          Uma variável é um nome para um valor que o algoritmo precisa lembrar.
+          Bons nomes reduzem confusão porque revelam o papel do dado.
+        </p>
+        <div class="code-and-note">
+          <pre><code>idade = 19
+tem_ingresso = True
+
+if idade &gt;= 18 and tem_ingresso:
+    print("Pode entrar")</code></pre>
+          <div>
+            <h3>Ideia principal</h3>
+            <p>
+              A variável não é só uma “caixa”: ela é uma decisão de modelagem.
+              O nome `tem_ingresso` comunica melhor que `x`.
+            </p>
+          </div>
+        </div>
+        <nav class="slide-nav"><a href="#slide-03">Voltar</a><a href="#slide-05">Próximo</a></nav>
+      </section>
+
+      <section class="slide" id="slide-05">
+        <p class="slide-number">05</p>
+        <h2>Tipos dizem que tipo de valor faz sentido</h2>
+        <div class="concept-grid">
+          <article><strong>Número</strong><span>idade, preço, distância</span></article>
+          <article><strong>Texto</strong><span>nome, e-mail, descrição</span></article>
+          <article><strong>Booleano</strong><span>verdadeiro ou falso</span></article>
+          <article><strong>Lista</strong><span>coleção de itens</span></article>
+        </div>
+        <p>
+          Tipos ajudam a evitar misturas estranhas, como somar um nome com uma data.
+          Algumas linguagens conferem isso antes de rodar; outras descobrem durante a execução.
+        </p>
+        <nav class="slide-nav"><a href="#slide-04">Voltar</a><a href="#slide-06">Próximo</a></nav>
+      </section>
+
+      <section class="slide split-slide" id="slide-06">
+        <div>
+          <p class="slide-number">06</p>
+          <h2>Estruturas de controle escolhem caminhos</h2>
+          <p>
+            Condicionais tratam decisões. Laços repetem tarefas enquanto uma regra
+            continuar válida ou para cada item de uma coleção.
+          </p>
+        </div>
+        <div class="flow-card">
+          <div class="flow-step teal">começar</div>
+          <div class="flow-step coral">condição?</div>
+          <div class="flow-row">
+            <span>sim: executar</span>
+            <span>não: encerrar</span>
+          </div>
+        </div>
+        <nav class="slide-nav"><a href="#slide-05">Voltar</a><a href="#slide-07">Próximo</a></nav>
+      </section>
+
+      <section class="slide" id="slide-07">
+        <p class="slide-number">07</p>
+        <h2>Funções transformam blocos de lógica em ferramentas reutilizáveis</h2>
+        <div class="code-and-note">
+          <pre><code>def calcular_media(notas):
+    total = sum(notas)
+    return total / len(notas)</code></pre>
+          <div>
+            <h3>Por que usar?</h3>
+            <p>
+              Uma função nomeia uma ação, recebe parâmetros e devolve resultado.
+              Isso deixa o programa mais testável, legível e fácil de alterar.
+            </p>
+          </div>
+        </div>
+        <nav class="slide-nav"><a href="#slide-06">Voltar</a><a href="#slide-08">Próximo</a></nav>
+      </section>
+
+      <section class="slide split-slide" id="slide-08">
+        <div>
+          <p class="slide-number">08</p>
+          <h2>Recursão resolve um problema repetindo a própria ideia</h2>
+          <p>
+            Uma função recursiva chama a si mesma com um caso menor. Ela precisa
+            de um caso base, senão o algoritmo não sabe quando parar.
+          </p>
+        </div>
+        <pre><code>def fatorial(n):
+    if n == 0:
+        return 1
+    return n * fatorial(n - 1)</code></pre>
+        <nav class="slide-nav"><a href="#slide-07">Voltar</a><a href="#slide-09">Próximo</a></nav>
+      </section>
+
+      <section class="slide" id="slide-09">
+        <p class="slide-number">09</p>
+        <h2>Estruturas de dados organizam muitos valores</h2>
+        <div class="concept-grid four">
+          <article><strong>Lista</strong><span>ordem importa: tarefas, notas, produtos.</span></article>
+          <article><strong>Mapa</strong><span>chave e valor: CPF para cadastro.</span></article>
+          <article><strong>Pilha</strong><span>último a entrar, primeiro a sair.</span></article>
+          <article><strong>Fila</strong><span>primeiro a entrar, primeiro a sair.</span></article>
+        </div>
+        <p>
+          A estrutura certa simplifica o algoritmo. A errada faz a solução ficar
+          lenta, confusa ou cheia de exceções.
+        </p>
+        <nav class="slide-nav"><a href="#slide-08">Voltar</a><a href="#slide-10">Próximo</a></nav>
+      </section>
+
+      <section class="slide" id="slide-10">
+        <p class="slide-number">10</p>
+        <h2>Complexidade pergunta: quanto isso cresce?</h2>
+        <div class="complexity-scale">
+          <span><strong>O(1)</strong> consulta direta</span>
+          <span><strong>O(n)</strong> varre uma lista</span>
+          <span><strong>O(n log n)</strong> ordenação eficiente</span>
+          <span><strong>O(n²)</strong> compara pares</span>
+        </div>
+        <p>
+          Não é sobre calcular tempo exato. É sobre prever se a solução aguenta
+          quando os dados deixam de ser pequenos.
+        </p>
+        <nav class="slide-nav"><a href="#slide-09">Voltar</a><a href="#slide-11">Próximo</a></nav>
+      </section>
+
+      <section class="slide" id="slide-11">
+        <p class="slide-number">11</p>
+        <h2>Panorama: linguagens carregam escolhas de projeto</h2>
+        <div class="language-strip">
+          <span>Java</span>
+          <span>Haskell</span>
+          <span>Python</span>
+          <span>Rust</span>
+          <span>TypeScript</span>
+          <span>Mojo</span>
+        </div>
+        <p>
+          A mesma lógica pode existir em várias linguagens. O que muda é o modo
+          de expressar, testar, escalar e manter essa lógica no mundo real.
+        </p>
+        <nav class="slide-nav"><a href="#slide-10">Voltar</a><a href="#slide-11b">Próximo</a></nav>
+      </section>
+
+      <section class="slide" id="slide-11b">
+        <p class="slide-number">11B</p>
+        <h2>Linguagens 2 vs 2: melhor depende do cenário</h2>
+        <div class="duel-grid">
+          <article class="duel-card">
+            <header><span>Python</span><span>vs</span><span>Java</span></header>
+            <div class="duel-body">
+              <div class="duel-side">
+                <strong>Python vence quando</strong>
+                <p>o objetivo é prototipar, automatizar ou explorar dados rápido. Contra Java: tende a exigir mais disciplina para grandes bases.</p>
+              </div>
+              <div class="duel-side">
+                <strong>Java vence quando</strong>
+                <p>o sistema é corporativo, grande e precisa de contratos fortes. Contra Python: é mais verboso para scripts e MVPs.</p>
+              </div>
+            </div>
+          </article>
+          <article class="duel-card">
+            <header><span>Rust</span><span>vs</span><span>TypeScript</span></header>
+            <div class="duel-body">
+              <div class="duel-side">
+                <strong>Rust vence quando</strong>
+                <p>performance e segurança de memória são críticas. Contra TypeScript: curva de aprendizado maior e menos foco em UI.</p>
+              </div>
+              <div class="duel-side">
+                <strong>TypeScript vence quando</strong>
+                <p>a entrega é web/mobile e precisa do ecossistema JavaScript. Contra Rust: não substitui sistemas de baixa camada.</p>
+              </div>
+            </div>
+          </article>
+          <article class="duel-card">
+            <header><span>Haskell</span><span>vs</span><span>Mojo</span></header>
+            <div class="duel-body">
+              <div class="duel-side">
+                <strong>Haskell vence quando</strong>
+                <p>a prioridade é modelagem funcional, tipos fortes e raciocínio matemático. Contra Mojo: não mira hardware/IA como foco principal.</p>
+              </div>
+              <div class="duel-side">
+                <strong>Mojo vence quando</strong>
+                <p>o foco é performance para IA e hardware moderno. Contra Haskell: ecossistema jovem e fatos precisam validação frequente.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-11">Voltar</a><a href="#slide-12">Próximo</a></nav>
+      </section>
+
+      <section class="slide language-slide" id="slide-12">
+        <p class="slide-number">12</p>
+        <h2>Java - OO clássica</h2>
+        <div class="language-layout">
+          <article><h3>O que é</h3><p>Linguagem de propósito geral, fortemente associada à orientação a objetos e à JVM.</p></article>
+          <article><h3>Para que serve</h3><p>Sistemas corporativos, aplicações Android legadas, backends, bancos, APIs e plataformas grandes.</p></article>
+          <article><h3>Curiosidade real</h3><p>A JVM é central para a portabilidade: o código compilado roda onde houver uma implementação compatível.</p></article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-11b">Voltar</a><a href="#slide-13">Próximo</a></nav>
+      </section>
+
+      <section class="slide language-slide" id="slide-13">
+        <p class="slide-number">13</p>
+        <h2>Haskell - funcional</h2>
+        <div class="language-layout">
+          <article><h3>O que é</h3><p>Linguagem funcional pura, com tipagem estática, inferência de tipos e avaliação preguiçosa.</p></article>
+          <article><h3>Para que serve</h3><p>Pesquisa, ensino de paradigmas, compiladores, sistemas que se beneficiam de tipos fortes e funções puras.</p></article>
+          <article><h3>Curiosidade real</h3><p>O nome homenageia Haskell Curry, lógico ligado à base matemática da programação funcional.</p></article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-12">Voltar</a><a href="#slide-14">Próximo</a></nav>
+      </section>
+
+      <section class="slide language-slide" id="slide-14">
+        <p class="slide-number">14</p>
+        <h2>Python - scripting e multiparadigma</h2>
+        <div class="language-layout">
+          <article><h3>O que é</h3><p>Linguagem de alto nível, interpretada, com sintaxe legível e bibliotecas amplas.</p></article>
+          <article><h3>Para que serve</h3><p>Automação, análise de dados, IA, scripts, APIs, ensino e prototipação rápida.</p></article>
+          <article><h3>Curiosidade real</h3><p>Seu nome não veio da cobra, mas do grupo de humor britânico Monty Python.</p></article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-13">Voltar</a><a href="#slide-15">Próximo</a></nav>
+      </section>
+
+      <section class="slide language-slide" id="slide-15">
+        <p class="slide-number">15</p>
+        <h2>Rust - sistema</h2>
+        <div class="language-layout">
+          <article><h3>O que é</h3><p>Linguagem de sistemas com foco em desempenho, segurança de memória e concorrência.</p></article>
+          <article><h3>Para que serve</h3><p>CLIs, serviços de alta performance, embarcados, infraestrutura, WebAssembly e componentes críticos.</p></article>
+          <article><h3>Curiosidade real</h3><p>O modelo de ownership permite segurança de memória sem depender de coletor de lixo.</p></article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-14">Voltar</a><a href="#slide-16">Próximo</a></nav>
+      </section>
+
+      <section class="slide language-slide" id="slide-16">
+        <p class="slide-number">16</p>
+        <h2>TypeScript - web/mobile</h2>
+        <div class="language-layout">
+          <article><h3>O que é</h3><p>JavaScript com sintaxe para tipos, criado para melhorar ferramentas e manutenção em escala.</p></article>
+          <article><h3>Para que serve</h3><p>Frontends, backends Node.js, apps com React Native, bibliotecas e projetos web grandes.</p></article>
+          <article><h3>Curiosidade real</h3><p>Os tipos são removidos na compilação: o resultado final executado é JavaScript.</p></article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-15">Voltar</a><a href="#slide-17">Próximo</a></nav>
+      </section>
+
+      <section class="slide language-slide" id="slide-17">
+        <p class="slide-number">17</p>
+        <h2>Mojo - emergente/nicho</h2>
+        <div class="language-layout">
+          <article><h3>O que é</h3><p>Linguagem em evolução para infraestrutura de IA e hardware heterogêneo, com sintaxe próxima de Python.</p></article>
+          <article><h3>Para que serve</h3><p>Código de alta performance para CPUs e GPUs, kernels e integração com o ecossistema Python.</p></article>
+          <article><h3>Curiosidade real</h3><p>A documentação da Modular destaca MLIR como base para mirar diferentes hardwares. Por estar evoluindo, versões e recursos devem ser revisados antes da apresentação final.</p></article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-16">Voltar</a><a href="#slide-18">Próximo</a></nav>
+      </section>
+
+      <section class="slide" id="slide-18">
+        <p class="slide-number">18</p>
+        <h2>Como o Codex ajudou - e onde precisa de cuidado</h2>
+        <div class="three-columns">
+          <article><h3>Ajudou</h3><p>Transformou requisitos do PDF em arquitetura de entrega, páginas e narrativa didática.</p></article>
+          <article><h3>Exigiu revisão</h3><p>Fatos de linguagens, principalmente tecnologias recentes como Mojo, pedem validação em fontes oficiais.</p></article>
+          <article><h3>Risco</h3><p>Uma LLM pode soar confiante mesmo quando mistura datas, termos ou generalizações.</p></article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-17">Voltar</a><a href="#slide-19">Próximo</a></nav>
+      </section>
+
+      <section class="slide final-slide" id="slide-19">
+        <p class="slide-number">19</p>
+        <h2>Fechamento</h2>
+        <p>
+          Lógica de programação é a base. Linguagens são ferramentas com
+          filosofias diferentes. LLMs podem acelerar a construção, mas a qualidade
+          final depende de revisão humana, exemplos claros e documentação honesta.
+        </p>
+        <div class="slide-actions">
+          <a href="../comparacao/index.html">Ir para comparação</a>
+          <a href="../prompts/index.html">Ver prompts</a>
+        </div>
+        <nav class="slide-nav"><a href="#slide-18">Voltar</a><a href="#slide-01">Capa</a></nav>
+      </section>
+    </main>
+  </body>
+</html>

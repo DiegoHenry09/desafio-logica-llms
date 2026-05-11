@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Documentação do Processo</title>
+    <link rel="stylesheet" href="../assets/site.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="../index.html" aria-label="Página inicial">
+        <span class="brand-mark">#</span>
+        <span>
+          <strong>Documentação</strong>
+          <small>Processo e critérios do desafio</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação">
+        <a href="../ocidente/index.html">Ocidente</a>
+        <a href="../oriente/index.html">Oriente</a>
+        <a href="../prompts/index.html">Prompts</a>
+        <a href="../comparacao/index.html">Comparação</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-title">
+        <p class="section-label">Registro obrigatório</p>
+        <h1>Documentação do processo</h1>
+        <p>
+          Esta área registra o caminho de produção da entrega: interpretação do
+          PDF, decisões de arquitetura, prompts, iterações, riscos de alucinação
+          e comparação real entre Codex e Qwen local.
+        </p>
+      </section>
+
+      <section class="content-grid">
+        <article class="content-card">
+          <span class="status done">Ocidente pronto</span>
+          <h2>Codex</h2>
+          <ul>
+            <li>Transformou o enunciado em arquitetura de site estático.</li>
+            <li>Editou arquivos HTML/CSS diretamente no VS Code.</li>
+            <li>Separou documentação, prompts e comparação.</li>
+            <li>Usou revisão humana como requisito para fatos incertos.</li>
+          </ul>
+        </article>
+        <article class="content-card">
+          <span class="status done">Executado localmente</span>
+          <h2>Qwen</h2>
+          <ul>
+            <li>Foi executado localmente no LM Studio com qwen/qwen3.5-9b.</li>
+            <li>Recebeu o PDF e a pasta do projeto como referência.</li>
+            <li>Gerou roteiro textual útil, mas exigiu revisão humana.</li>
+            <li>Teve erro factual, excesso de slides, ruído de contexto e limite ao tentar código.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="wide-section correction-shot">
+        <div>
+          <p class="section-label">Ajuste de correção visual</p>
+          <h2>Problema encontrado no portal</h2>
+          <p>
+            O print abaixo registra o estado anterior do front: o título ficou
+            grande demais, com pouco respiro útil entre texto e componente visual,
+            prejudicando a leitura em apresentação.
+          </p>
+          <ul class="correction-list">
+            <li>Reduzi a escala do H1 e encurtei a chamada principal.</li>
+            <li>Compactei o diagrama de lógica para não competir com o texto.</li>
+            <li>Diminui espaçamentos verticais para reduzir rolagem desnecessária.</li>
+          </ul>
+        </div>
+        <img src="../assets/evidencias/portal-antes-ajuste.png" alt="Print do portal antes do ajuste visual, com título muito grande e composição pouco compacta.">
+      </section>
+
+      <section class="wide-section">
+        <p class="section-label">Checklist do PDF</p>
+        <h2>Critérios cobertos</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Critério</th>
+                <th>Status</th>
+                <th>Evidência</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Apresentação em HTML</td>
+                <td><span class="status done">feito</span></td>
+                <td>Portal e slides em HTML/CSS estático.</td>
+              </tr>
+              <tr>
+                <td>Lógica de programação</td>
+                <td><span class="status done">feito</span></td>
+                <td>Slides de variáveis, tipos, controle, funções, recursão, dados e complexidade.</td>
+              </tr>
+              <tr>
+                <td>Índice de linguagens</td>
+                <td><span class="status done">feito</span></td>
+                <td>Java, Haskell, Python, Rust, TypeScript e Mojo.</td>
+              </tr>
+              <tr>
+                <td>Duas LLMs</td>
+                <td><span class="status done">feito</span></td>
+                <td>Codex implementou a entrega; Qwen local gerou conteúdo documentado e revisado.</td>
+              </tr>
+              <tr>
+                <td>Documentação de prompts</td>
+                <td><span class="status done">feito</span></td>
+                <td>Arquivos em `prompts/` e resumo em `processo.md`.</td>
+              </tr>
+              <tr>
+                <td>Comparação crítica</td>
+                <td><span class="status done">feito</span></td>
+                <td>Comparação baseada no processo observado, sem afirmar superioridade sem benchmark.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <article class="content-card">
+          <h2>Fontes consultadas para reduzir risco factual</h2>
+          <ul>
+            <li><a href="https://www.oracle.com/java/technologies/introduction-to-java.html">Oracle - Java Language Environment</a></li>
+            <li><a href="https://www.haskell.org/">Haskell.org - Features</a></li>
+            <li><a href="https://docs.python.org/3/tutorial/appetite.html">Python docs - nome inspirado em Monty Python</a></li>
+            <li><a href="https://www.rust-lang.org/">Rust Language</a></li>
+            <li><a href="https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html">Rust Book - ownership</a></li>
+            <li><a href="https://devblogs.microsoft.com/typescript/announcing-typescript-1-0/">Microsoft - TypeScript 1.0</a></li>
+            <li><a href="https://docs.modular.com/mojo/manual/">Modular - Mojo Manual</a></li>
+          </ul>
+        </article>
+        <article class="content-card">
+          <h2>Observações do Qwen local</h2>
+          <ul>
+            <li>Setup observado: LM Studio, qwen/qwen3.5-9b, contexto 15000, 10.37 GB / 32 GB.</li>
+            <li>O modelo ajudou a estruturar conteúdo didático.</li>
+            <li>Errou ao atribuir Mojo à Meta.</li>
+            <li>Gerou 20 slides apesar do pedido de 12 a 16.</li>
+            <li>Apareceu contaminação de contexto com “QA Copilot”.</li>
+            <li>Ao gerar código, caminhou para uma resposta longa com dependência externa e limite de contexto.</li>
+          </ul>
+        </article>
+        <article class="content-card">
+          <h2>Arquivo detalhado</h2>
+          <p>
+            O documento em Markdown concentra o processo em formato fácil de
+            versionar e revisar.
+          </p>
+          <a class="button ghost" href="../processo.md">Abrir processo.md</a>
+        </article>
+      </section>
+
+      <section class="wide-section verdict-panel">
+        <p class="section-label">Depoimento do autor</p>
+        <h2>Experiência de uso: Ocidente vs Oriente</h2>
+        <p>
+          A comparação abaixo registra minha experiência prática com cada modelo,
+          em formato de métrica, para facilitar a apresentação oral e mostrar a
+          diferença entre uma LLM agêntica no VS Code e uma LLM local em modo chat.
+        </p>
+        <div class="experience-matrix">
+          <div class="experience-head"></div>
+          <div class="experience-head west">Ocidente / Codex</div>
+          <div class="experience-head east">Oriente / Qwen local</div>
+
+          <div class="metric-label">Ambiente</div>
+          <div>Codex, o famoso ChatGPT, versão 5.5 em raciocínio Extra High, usado como agente dentro do VS Code.</div>
+          <div>Qwen local no LM Studio, rodando no meu hardware: RTX 4070 Ti, 32 GB de RAM, 12 GB de VRAM e processador Intel de 15ª geração.</div>
+
+          <div class="metric-label">Modo de uso</div>
+          <div>Experiência agêntica: além de responder, ele leu contexto, sugeriu arquitetura, editou arquivos e acompanhou mudanças.</div>
+          <div>Experiência mais próxima de chat: enviar prompt, anexar referência e receber uma estrutura textual para revisar.</div>
+
+          <div class="metric-label">Quantidade de iterações</div>
+          <div>Em dois a três prompts principais, a base da entrega já estava bem encaminhada; os retornos seguintes foram de curadoria.</div>
+          <div>Precisou de prompt inicial, revisão crítica e tentativa separada de código; exigiu validação humana com mais frequência.</div>
+
+          <div class="metric-label">Pontos fortes</div>
+          <div>Entendeu o PDF, organizou pastas, criou o portal, montou a apresentação e manteve o processo documentado.</div>
+          <div>Foi útil para estruturar roteiro, gerar ideias didáticas e mostrar diferenças reais de uma LLM local.</div>
+
+          <div class="metric-label">Limites</div>
+          <div>Como toda LLM, ainda precisa de usuário crítico. Principalmente no front-end, a base funciona, mas exige lapidação visual.</div>
+          <div>Modelo menor que os modelos pagos de ponta; menos confiável para código longo e mais sujeito a erro factual ou estouro de contexto.</div>
+
+          <div class="metric-label">Veredito</div>
+          <div>Foi ótimo. Muito bom. Acelerou a entrega e funcionou como parceiro de estruturação.</div>
+          <div>Bom e útil para tarefas específicas, interessante por rodar localmente, mas limitado para execução técnica.</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Documentação curta, mas auditável.</span>
+      <span>Parte da avaliação do desafio.</span>
+    </footer>
+  </body>
+</html>
