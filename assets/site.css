@@ -835,3 +835,187 @@ td {
     flex-direction: column;
   }
 }
+
+/* Database overview additions */
+.portal-flow {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.flow-lane {
+  display: grid;
+  grid-template-columns: minmax(100px, 0.55fr) minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: center;
+  border-left: 6px solid var(--teal);
+  background: var(--soft);
+  padding: 0.8rem;
+}
+
+.flow-lane:nth-child(2n) {
+  border-left-color: var(--coral);
+}
+
+.flow-lane:nth-child(3n) {
+  border-left-color: var(--violet);
+}
+
+.flow-lane strong {
+  color: var(--ink);
+}
+
+.flow-lane span {
+  color: var(--muted);
+}
+
+.db-summary-grid,
+.db-question-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.db-summary-card,
+.db-question-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(11, 29, 77, 0.07);
+  padding: 1rem;
+}
+
+.db-summary-card h3,
+.db-question-card h3 {
+  margin: 0 0 0.45rem;
+  color: var(--ink);
+}
+
+.db-summary-card p,
+.db-question-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .db-summary-grid,
+  .db-question-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .flow-lane {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Database badge and warning additions */
+.db-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.8rem;
+}
+
+.db-card-meta span {
+  display: inline-flex;
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 900;
+  padding: 0.35rem 0.55rem;
+}
+
+.db-avoid {
+  margin-top: 0.7rem !important;
+  border-left: 5px solid var(--coral);
+  background: rgba(255, 85, 62, 0.08);
+  padding: 0.6rem 0.7rem;
+}
+
+.llm-warning {
+  border: 1px solid rgba(255, 85, 62, 0.35);
+  border-left: 8px solid var(--coral);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(11, 29, 77, 0.07);
+  padding: 1rem;
+}
+
+.llm-warning strong {
+  color: var(--ink);
+}
+
+.llm-warning p {
+  color: var(--muted);
+  margin: 0.35rem 0 0;
+}
+
+/* Logic overview additions */
+.logic-summary-grid,
+.language-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.logic-summary-card,
+.language-summary-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(11, 29, 77, 0.07);
+  padding: 1rem;
+}
+
+.logic-summary-card h3,
+.language-summary-card h3 {
+  margin: 0 0 0.45rem;
+  color: var(--ink);
+}
+
+.logic-summary-card p,
+.language-summary-card p {
+  margin: 0.45rem 0;
+  color: var(--muted);
+}
+
+.logic-summary-card strong,
+.language-summary-card strong {
+  color: var(--ink);
+}
+
+.logic-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.75rem;
+}
+
+.logic-meta span {
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 900;
+  padding: 0.35rem 0.55rem;
+}
+
+.logic-avoid {
+  border-left: 5px solid var(--coral);
+  background: rgba(255, 85, 62, 0.08);
+  padding: 0.6rem 0.7rem;
+}
+
+@media (max-width: 900px) {
+  .logic-summary-grid,
+  .language-summary-grid {
+    grid-template-columns: 1fr;
+  }
+}

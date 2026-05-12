@@ -12,7 +12,7 @@
       <a class="deck-home" href="../index.html">Desafio LLMs</a>
       <nav aria-label="Slides da apresentação">
         <a href="#slide-01">Início</a>
-        <a href="#slide-04">Conceitos</a>
+        <a href="#slide-02b">Matriz</a><a href="#slide-04">Conceitos</a>
         <a href="#slide-10">Linguagens</a>
         <a href="#slide-18">LLM</a>
         <a href="../oriente/index.html">Oriente/Qwen</a>
@@ -58,7 +58,48 @@
             <p>Cada linguagem favorece certos estilos, comunidades e problemas. Não existe uma vencedora universal.</p>
           </article>
         </div>
-        <nav class="slide-nav"><a href="#slide-01">Voltar</a><a href="#slide-03">Próximo</a></nav>
+        <nav class="slide-nav"><a href="#slide-01">Voltar</a><a href="#slide-02b">Próximo</a></nav>
+      </section>
+
+      <section class="slide" id="slide-02b">
+        <p class="slide-number">02B</p>
+        <h2>Matriz rápida: conceito, uso e anti-padrão</h2>
+        <p>
+          Para ensinar lógica, não basta nomear peças. O leitor precisa entender
+          quando cada peça ajuda e quando ela deixa o algoritmo mais confuso.
+        </p>
+        <div class="logic-decision-grid">
+          <article class="logic-decision-card"><h3>Variáveis e tipos</h3><p><strong>Use:</strong> para tornar dados explícitos.</p><p><strong>Evite:</strong> nomes genéricos e misturar texto, número e data sem intenção.</p><div class="logic-chip-row"><span>idade</span><span>boolean</span><span>lista</span></div></article>
+          <article class="logic-decision-card"><h3>Controle e funções</h3><p><strong>Use:</strong> para separar decisões e ações reutilizáveis.</p><p><strong>Evite:</strong> blocos gigantes de if/else e funções que fazem tudo.</p><div class="logic-chip-row"><span>if</span><span>for</span><span>return</span></div></article>
+          <article class="logic-decision-card"><h3>Dados e complexidade</h3><p><strong>Use:</strong> para escolher lista, mapa, fila ou pilha conforme o acesso.</p><p><strong>Evite:</strong> lista para tudo e algoritmo O(n²) sem perceber o custo.</p><div class="logic-chip-row"><span>mapa</span><span>fila</span><span>O(n)</span></div></article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-02">Voltar</a><a href="#slide-02c">Próximo</a></nav>
+      </section>
+
+      <section class="slide" id="slide-02c">
+        <p class="slide-number">02C</p>
+        <h2>Linguagens: família, ecossistema e limite</h2>
+        <p>
+          A linguagem certa depende de produto, equipe, ecossistema e risco.
+          O mesmo algoritmo pode existir em várias linguagens, mas a manutenção muda.
+        </p>
+        <div class="language-decision-grid">
+          <article class="language-decision-card"><h3>Java</h3><p><strong>Brilha:</strong> APIs corporativas e contratos fortes na JVM.</p><p><strong>Evite:</strong> scripts curtos que pedem rapidez.</p><div class="logic-chip-row"><span>OO</span><span>JVM</span><span>Spring</span></div></article>
+          <article class="language-decision-card"><h3>Python</h3><p><strong>Brilha:</strong> dados, automação, IA e protótipos.</p><p><strong>Evite:</strong> núcleo de alta performance sem extensão ou arquitetura.</p><div class="logic-chip-row"><span>scripting</span><span>pip</span><span>notebooks</span></div></article>
+          <article class="language-decision-card"><h3>Rust</h3><p><strong>Brilha:</strong> performance e segurança de memória.</p><p><strong>Evite:</strong> CRUD simples onde curva de aprendizado não se paga.</p><div class="logic-chip-row"><span>ownership</span><span>Cargo</span><span>sistemas</span></div></article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-02b">Voltar</a><a href="#slide-02d">Próximo</a></nav>
+      </section>
+
+      <section class="slide" id="slide-02d">
+        <p class="slide-number">02D</p>
+        <h2>Onde LLMs costumam errar em lógica</h2>
+        <div class="llm-risk-grid">
+          <article class="llm-risk-card"><h3>Explicação sem teste</h3><p>A LLM pode gerar exemplo bonito que não roda. Código didático ainda precisa ser executável.</p></article>
+          <article class="llm-risk-card"><h3>Complexidade inventada</h3><p>Modelos confundem O(n), O(log n) e O(n²) quando não são forçados a justificar passo a passo.</p></article>
+          <article class="llm-risk-card"><h3>Linguagem por moda</h3><p>Ela tende a recomendar Python, Rust ou Mojo sem olhar equipe, ecossistema e manutenção.</p></article>
+        </div>
+        <nav class="slide-nav"><a href="#slide-02c">Voltar</a><a href="#slide-03">Próximo</a></nav>
       </section>
 
       <section class="slide split-slide" id="slide-03">

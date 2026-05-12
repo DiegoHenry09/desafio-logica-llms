@@ -45,3 +45,29 @@ Correções feitas:
 - [x] Prompt real registrado.
 - [x] Comparações 2 v 2 adicionadas.
 - [x] Evidências reais adicionadas.
+
+## Correções após avaliação técnica
+
+Uma avaliação técnica posterior apontou que o portal raiz e o portal da fase de bancos ainda funcionavam mais como índice do que como material didático. A crítica principal foi correta: se o avaliador não clicasse nas páginas internas, aprenderia pouco sobre as nove famílias.
+
+Correções aplicadas nesta rodada:
+
+- O `index.html` raiz deixou de abrir apenas com lógica de programação e passou a apresentar o portal como duas fases: raciocínio lógico e arquitetura de dados.
+- A home recebeu um fluxo visual de aplicação moderna: backend, Redis, PostgreSQL, search/vetor, OLAP e métricas.
+- A home passou a trazer cards resumidos das nove famílias, para ensinar o essencial antes do clique.
+- O `bancos-de-dados/index.html` recebeu matriz de decisão com modelo mental, caso de uso, antiuso e relação com IA.
+- Foram adicionadas perguntas reais de engenharia: ACID, consistência eventual, tipo de consulta e custo operacional.
+- Foram adicionadas lições aprendidas sobre vetor não substituir transacional, Prometheus não ser depósito infinito, NoSQL não ser escala mágica e search/vetor serem complementares.
+
+
+## Correções após segunda avaliação técnica
+
+A segunda avaliação reconheceu a evolução da home, mas apontou três lacunas ainda existentes na vitrine: anti-padrões, produtos de referência e linguagens/interfaces de consulta.
+
+Correções aplicadas:
+
+- Cards da home e do portal de bancos receberam produtos e interfaces em badges.
+- Cada família passou a ter uma linha curta de anti-padrão/Quando evitar.
+- A matriz de decisão recebeu colunas específicas de produtos e interfaces.
+- O fluxo visual separou Time-Series de OLAP para não misturar telemetria em tempo real com análise histórica.
+- Foi adicionado um alerta explícito sobre alucinação de LLMs em recomendações de bancos de dados.

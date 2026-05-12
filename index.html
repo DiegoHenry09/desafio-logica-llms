@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Desafio Lógica com LLMs</title>
+    <title>Desafio Trainee com LLMs</title>
     <link rel="stylesheet" href="assets/site.css">
   </head>
   <body>
@@ -12,7 +12,7 @@
         <span class="brand-mark">{ }</span>
         <span>
           <strong>Desafio Trainee</strong>
-          <small>Lógica de programação com LLMs</small>
+          <small>Lógica, LLMs e bancos de dados</small>
         </span>
       </a>
       <nav class="nav-links" aria-label="Navegação principal">
@@ -28,94 +28,146 @@
     <main>
       <section class="hero portal-hero">
         <div class="hero-copy">
-          <p class="section-label">Entrega HTML para GitHub Pages</p>
-          <h1>Lógica com LLMs: do raciocínio à apresentação.</h1>
+          <p class="section-label">Portal de entregas HTML</p>
+          <h1>Do raciocínio à arquitetura de dados.</h1>
           <p>
-            Um portal estático para apresentar a versão Ocidente feita com Codex,
-            apresentar a versão Oriente com Qwen local e documentar o processo de uso
-            das duas inteligências artificiais.
+            Este portal reúne duas fases do desafio: primeiro, lógica de programação
+            com apoio de LLMs; agora, escolha de bancos de dados. A segunda fase
+            foca em persistência: qual dado guardar, como consultar, quando escalar
+            e onde cada tipo aparece em sistemas com IA.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="ocidente/index.html">Abrir apresentação Ocidente</a>
-            <a class="button ghost" href="comparacao/index.html">Ver comparação</a>
+            <a class="button primary" href="bancos-de-dados/index.html">Aprender bancos de dados</a>
+            <a class="button ghost" href="ocidente/index.html">Rever fase lógica</a>
           </div>
         </div>
-        <div class="logic-board" aria-label="Diagrama visual de lógica">
-          <div class="node node-input">Entrada</div>
-          <div class="connector"></div>
-          <div class="decision">?</div>
-          <div class="connector"></div>
-          <div class="node node-output">Saída</div>
-          <div class="board-note">problema + regras + dados = solução explicável</div>
+        <div class="portal-flow" aria-label="Fluxo visual de arquitetura de dados">
+          <div class="flow-lane"><strong>Usuário e backend</strong><span>recebem ações, validam regras e decidem o caminho do dado.</span></div>
+          <div class="flow-lane"><strong>Redis</strong><span>guarda cache, sessão e rate limit quando a pergunta é por chave.</span></div>
+          <div class="flow-lane"><strong>PostgreSQL</strong><span>mantém pedidos, pagamentos e cadastros com transação e consistência.</span></div>
+          <div class="flow-lane"><strong>Elasticsearch + Vetor</strong><span>entregam busca textual, RAG e recuperação por significado.</span></div>
+          <div class="flow-lane"><strong>Prometheus/InfluxDB</strong><span>medem telemetria em tempo real, latência e saúde de modelos.</span></div>
+          <div class="flow-lane"><strong>OLAP</strong><span>analisa histórico, experimentos, BI e comportamento agregado.</span></div>
         </div>
       </section>
 
       <section class="quick-grid" aria-label="Áreas do projeto">
         <article class="area-card accent-coral">
-          <span class="icon-code" aria-hidden="true">&lt;/&gt;</span>
-          <h2>Ocidente/Codex</h2>
-          <p>Apresentação completa com conceitos de lógica, panorama de linguagens e notas críticas.</p>
-          <a href="ocidente/index.html">Entrar</a>
+          <span class="icon-code" aria-hidden="true">DB</span>
+          <h2>Bancos de Dados</h2>
+          <p>Fase 2 com nove famílias, matriz de decisão, casos reais, anti-padrões e relação com IA.</p>
+          <a href="bancos-de-dados/index.html">Entrar na fase 2</a>
         </article>
         <article class="area-card accent-teal">
-          <span class="icon-code" aria-hidden="true">Q</span>
-          <h2>Oriente/Qwen</h2>
-          <p>Apresentação didática com conteúdo corrigido e auditoria da resposta real do Qwen local.</p>
-          <a href="oriente/index.html">Abrir apresentação</a>
+          <span class="icon-code" aria-hidden="true">C</span>
+          <h2>Ocidente/Codex</h2>
+          <p>Fase 1 com lógica, linguagens e processo de construção da apresentação.</p>
+          <a href="ocidente/index.html">Abrir fase 1</a>
         </article>
         <article class="area-card accent-violet">
           <span class="icon-code" aria-hidden="true">#</span>
           <h2>Documentação</h2>
-          <p>Checklist do PDF, iterações, decisões, pontos revisados e riscos de alucinação.</p>
+          <p>Checklist, iterações, decisões, correções e riscos de alucinação observados.</p>
           <a href="documentacao/index.html">Ler processo</a>
         </article>
         <article class="area-card accent-gold">
           <span class="icon-code" aria-hidden="true">?</span>
           <h2>Prompts</h2>
-          <p>Registro em ordem dos prompts usados, objetivo, aproveitamento e próximos ajustes.</p>
+          <p>Registro dos prompts, do aproveitamento e do que foi corrigido por revisão humana.</p>
           <a href="prompts/index.html">Ver biblioteca</a>
         </article>
       </section>
 
+
+      <section class="wide-section">
+        <p class="section-label">Lógica em uma tela</p>
+        <h2>O primeiro desafio também precisa ensinar antes do clique</h2>
+        <p>
+          A crítica aplicada à fase de bancos também vale aqui: a home não deve ser só vitrine.
+          Estes cards resumem os fundamentos de lógica, quando usar cada ideia e quando ela vira anti-padrão.
+        </p>
+        <div class="logic-summary-grid">
+          <article class="logic-summary-card"><h3>Variáveis</h3><p><strong>Conceito:</strong> nomeiam valores que o algoritmo precisa lembrar.</p><p><strong>Use para:</strong> estado temporário, contadores, flags e dados de entrada.</p><p class="logic-avoid"><strong>Quando evitar:</strong> nomes genéricos como x quando o papel do dado importa.</p><div class="logic-meta"><span>idade, saldo, temIngresso</span></div></article>
+          <article class="logic-summary-card"><h3>Tipos</h3><p><strong>Conceito:</strong> definem que operações fazem sentido sobre um valor.</p><p><strong>Use para:</strong> evitar somar texto com número ou tratar data como string solta.</p><p class="logic-avoid"><strong>Quando evitar:</strong> ignorar tipos em sistemas grandes, porque o erro aparece tarde.</p><div class="logic-meta"><span>number, string, boolean, list</span></div></article>
+          <article class="logic-summary-card"><h3>Controle de fluxo</h3><p><strong>Conceito:</strong> escolhe caminhos e repete tarefas.</p><p><strong>Use para:</strong> regras de negócio, validação, loops sobre coleções.</p><p class="logic-avoid"><strong>Quando evitar:</strong> condicionais gigantes sem função ou regra nomeada.</p><div class="logic-meta"><span>if, else, for, while</span></div></article>
+          <article class="logic-summary-card"><h3>Funções</h3><p><strong>Conceito:</strong> transformam um bloco de passos em ferramenta reutilizável.</p><p><strong>Use para:</strong> testar, nomear intenção e reduzir repetição.</p><p class="logic-avoid"><strong>Quando evitar:</strong> funções enormes que fazem cadastro, cálculo e envio ao mesmo tempo.</p><div class="logic-meta"><span>parâmetro, retorno, escopo</span></div></article>
+          <article class="logic-summary-card"><h3>Recursão</h3><p><strong>Conceito:</strong> resolve um problema chamando a mesma ideia em versão menor.</p><p><strong>Use para:</strong> árvores, grafos, divisão e conquista, estruturas aninhadas.</p><p class="logic-avoid"><strong>Quando evitar:</strong> quando um laço simples é mais claro ou quando falta caso base.</p><div class="logic-meta"><span>caso base, chamada recursiva</span></div></article>
+          <article class="logic-summary-card"><h3>Estruturas de dados</h3><p><strong>Conceito:</strong> organizam muitos valores conforme o acesso necessário.</p><p><strong>Use para:</strong> fila para atendimento, pilha para desfazer, mapa para busca direta.</p><p class="logic-avoid"><strong>Quando evitar:</strong> lista para tudo, mesmo quando busca por chave seria melhor.</p><div class="logic-meta"><span>lista, mapa, pilha, fila</span></div></article>
+          <article class="logic-summary-card"><h3>Complexidade</h3><p><strong>Conceito:</strong> estima crescimento de tempo e memória quando a entrada aumenta.</p><p><strong>Use para:</strong> comparar algoritmo antes de virar gargalo em produção.</p><p class="logic-avoid"><strong>Quando evitar:</strong> micro-otimizar antes de entender O(n), O(log n) ou O(n²).</p><div class="logic-meta"><span>O(1), O(n), O(n log n)</span></div></article>
+          <article class="logic-summary-card"><h3>Paradigmas</h3><p><strong>Conceito:</strong> organizam o jeito de pensar o código.</p><p><strong>Use para:</strong> OO para domínio rico, funcional para transformação, scripting para automação.</p><p class="logic-avoid"><strong>Quando evitar:</strong> escolher paradigma por moda sem olhar equipe e manutenção.</p><div class="logic-meta"><span>OO, funcional, scripting</span></div></article>
+          <article class="logic-summary-card"><h3>LLMs no processo</h3><p><strong>Conceito:</strong> ajudam a estruturar exemplos e revisar explicações.</p><p><strong>Use para:</strong> rascunhar, comparar alternativas e encontrar lacunas.</p><p class="logic-avoid"><strong>Quando evitar:</strong> aceitar código ou conceito sem testar e validar fonte.</p><div class="logic-meta"><span>prompt, revisão, teste</span></div></article>
+        </div>
+      </section>
+
+      <section class="wide-section">
+        <p class="section-label">Linguagens em contexto</p>
+        <h2>Não existe linguagem vencedora universal</h2>
+        <div class="language-summary-grid">
+          <article class="language-summary-card"><h3>Java</h3><p><strong>Família:</strong> OO clássica</p><p><strong>Interface/ecossistema:</strong> JVM, Spring</p><p><strong>Onde brilha:</strong> sistemas corporativos, APIs, bancos e integrações críticas.</p><p class="logic-avoid"><strong>Quando evitar:</strong> scripts curtos e protótipos descartáveis.</p></article>
+          <article class="language-summary-card"><h3>Haskell</h3><p><strong>Família:</strong> funcional pura</p><p><strong>Interface/ecossistema:</strong> GHC, tipos fortes</p><p><strong>Onde brilha:</strong> ensinar imutabilidade, composição e modelagem por tipos.</p><p class="logic-avoid"><strong>Quando evitar:</strong> times sem maturidade funcional quando entrega imediata é prioridade.</p></article>
+          <article class="language-summary-card"><h3>Python</h3><p><strong>Família:</strong> scripting / multiparadigma</p><p><strong>Interface/ecossistema:</strong> pip, notebooks</p><p><strong>Onde brilha:</strong> automação, dados, IA, ETL e prototipação rápida.</p><p class="logic-avoid"><strong>Quando evitar:</strong> núcleo de altíssima performance sem extensões ou disciplina de arquitetura.</p></article>
+          <article class="language-summary-card"><h3>Rust</h3><p><strong>Família:</strong> sistemas</p><p><strong>Interface/ecossistema:</strong> Cargo, ownership</p><p><strong>Onde brilha:</strong> performance, segurança de memória, CLIs e infraestrutura.</p><p class="logic-avoid"><strong>Quando evitar:</strong> CRUD simples onde a curva de aprendizado não se paga.</p></article>
+          <article class="language-summary-card"><h3>TypeScript</h3><p><strong>Família:</strong> web/mobile</p><p><strong>Interface/ecossistema:</strong> Node, browser</p><p><strong>Onde brilha:</strong> front-end, Node.js, produtos web e contratos em JavaScript.</p><p class="logic-avoid"><strong>Quando evitar:</strong> drivers de baixo nível ou tarefas que exigem controle fino de memória.</p></article>
+          <article class="language-summary-card"><h3>Mojo</h3><p><strong>Família:</strong> emergente / IA</p><p><strong>Interface/ecossistema:</strong> ecossistema Modular</p><p><strong>Onde brilha:</strong> explorar performance próxima ao Python em cenários de IA.</p><p class="logic-avoid"><strong>Quando evitar:</strong> produção conservadora sem validar maturidade do ecossistema.</p></article>
+        </div>
+      </section>
+
+      <section class="wide-section">
+        <p class="section-label">Bancos em uma tela</p>
+        <h2>O mínimo que o leitor precisa entender antes de clicar</h2>
+        <div class="db-summary-grid">
+          <article class="db-summary-card"><h3>Relacional SQL</h3><p>Use quando regras, joins e transações ACID são parte do negócio: pedidos, pagamentos, estoque e ERP.</p><div class="db-card-meta"><span>PostgreSQL, MySQL, Oracle</span><span>SQL</span></div><p class="db-avoid"><strong>Quando evitar:</strong> para busca vetorial, catálogo muito variável ou escala distribuída com consistência eventual.</p></article>
+          <article class="db-summary-card"><h3>Documento</h3><p>Use quando o objeto muda de formato e costuma ser lido inteiro: catálogo, perfil, CMS e app mobile.</p><div class="db-card-meta"><span>MongoDB, Couchbase, Firestore</span><span>JSON APIs / SDKs</span></div><p class="db-avoid"><strong>Quando evitar:</strong> para financeiro com muitos joins, integridade cruzada e relatórios relacionais pesados.</p></article>
+          <article class="db-summary-card"><h3>Key-Value</h3><p>Use quando a pergunta é direta por chave: cache, sessão, token, rate limit e ranking.</p><div class="db-card-meta"><span>Redis, DynamoDB, Memcached</span><span>Comandos / APIs</span></div><p class="db-avoid"><strong>Quando evitar:</strong> para consultas ricas por vários campos, joins ou análise histórica.</p></article>
+          <article class="db-summary-card"><h3>Wide-Column</h3><p>Use quando há escrita massiva distribuída e consultas previstas: mensagens, IoT, telemetria e eventos.</p><div class="db-card-meta"><span>Cassandra, ScyllaDB, HBase</span><span>CQL / APIs</span></div><p class="db-avoid"><strong>Quando evitar:</strong> para consulta livre, transações complexas e projetos pequenos sem equipe de operação.</p></article>
+          <article class="db-summary-card"><h3>Grafo</h3><p>Use quando a resposta está nas relações: fraude, dependências, redes, recomendação e knowledge graph.</p><div class="db-card-meta"><span>Neo4j, ArangoDB, Neptune</span><span>Cypher / Gremlin / SPARQL</span></div><p class="db-avoid"><strong>Quando evitar:</strong> para dados tabulares simples, agregação colunar ou busca semântica pura.</p></article>
+          <article class="db-summary-card"><h3>Time-Series</h3><p>Use quando tempo é o eixo principal: métricas, sensores, latência, alertas e observabilidade de modelos.</p><div class="db-card-meta"><span>InfluxDB, TimescaleDB, Prometheus</span><span>PromQL / SQL / Flux</span></div><p class="db-avoid"><strong>Quando evitar:</strong> como cadastro geral ou quando labels infinitas criam cardinalidade explosiva.</p></article>
+          <article class="db-summary-card"><h3>Search</h3><p>Use para texto, relevância e filtros: busca de produto, logs, documentação e suporte.</p><div class="db-card-meta"><span>Elasticsearch, OpenSearch, Meilisearch</span><span>REST DSL / SDKs</span></div><p class="db-avoid"><strong>Quando evitar:</strong> como fonte transacional primária para pedido, pagamento e saldo.</p></article>
+          <article class="db-summary-card"><h3>Vetorial</h3><p>Use para similaridade semântica: RAG, memória de agentes e recomendação por significado.</p><div class="db-card-meta"><span>Pinecone, Weaviate, Qdrant, pgvector</span><span>APIs / SQL pgvector</span></div><p class="db-avoid"><strong>Quando evitar:</strong> como fonte da verdade: similaridade não garante fato correto nem transação.</p></article>
+          <article class="db-summary-card"><h3>OLAP colunar</h3><p>Use para análise de muitos dados: BI, métricas históricas, experimentos e feature engineering.</p><div class="db-card-meta"><span>ClickHouse, BigQuery, Snowflake, DuckDB</span><span>SQL / BI connectors</span></div><p class="db-avoid"><strong>Quando evitar:</strong> para login, carrinho, pedido e atualização linha a linha em tempo real.</p></article>
+        </div>
+      </section>
+
+      <section class="wide-section">
+        <p class="section-label">Alerta sobre LLMs</p>
+        <div class="llm-warning">
+          <strong>LLMs tendem a recomendar bancos por moda, não por requisito.</strong>
+          <p>Nesta fase, a própria revisão humana corrigiu uma simulação indevida da versão Oriente. Em bancos de dados, o mesmo risco aparece no conteúdo: confundir OLAP com OLTP, tratar Prometheus como banco genérico ou vender vetor como fonte da verdade.</p>
+        </div>
+      </section>
+
       <section class="wide-section split-section">
         <div>
-          <p class="section-label">Nova fase</p>
-          <h2>Tipos de bancos de dados</h2>
+          <p class="section-label">Perguntas de engenheiro</p>
+          <h2>A decisão não começa pelo nome do produto</h2>
           <p>
-            A segunda fase reaproveita esta estrutura para explicar famílias de
-            bancos de dados: SQL, documento, key-value, wide-column, grafo,
-            time-series, search, vetor e OLAP. O foco é didático: entender
-            quando usar, quando evitar e como cada tipo aparece em sistemas de IA.
+            Em vez de perguntar “MongoDB ou PostgreSQL?”, um engenheiro pergunta:
+            qual consistência preciso, como o dado será lido, qual latência é aceitável,
+            se preciso de ACID, se a consulta é por relação, texto, tempo ou significado.
           </p>
-          <div class="hero-actions">
-            <a class="button primary" href="bancos-de-dados/index.html">Abrir fase bancos</a>
-            <a class="button ghost" href="bancos-de-dados/documentacao/index.html">Ver checklist</a>
-          </div>
         </div>
         <ol class="timeline">
-          <li><strong>Modelar</strong><span>entender o formato dos dados.</span></li>
-          <li><strong>Consultar</strong><span>prever as perguntas principais.</span></li>
-          <li><strong>Escalar</strong><span>avaliar volume, latência e consistência.</span></li>
-          <li><strong>Validar</strong><span>conferir fatos em documentação oficial.</span></li>
+          <li><strong>ACID?</strong><span>Pagamento e estoque não aceitam meia transação.</span></li>
+          <li><strong>Eventual?</strong><span>Feeds, métricas e eventos podem tolerar atraso controlado.</span></li>
+          <li><strong>Busca?</strong><span>Texto e ranking pedem índice; RAG pede vetor e metadados.</span></li>
+          <li><strong>Operação?</strong><span>Cluster distribuído resolve escala, mas cobra manutenção.</span></li>
         </ol>
       </section>
 
       <section class="wide-section split-section">
         <div>
-          <p class="section-label">Como apresentar</p>
-          <h2>Uma narrativa em cinco movimentos</h2>
+          <p class="section-label">Como apresentar a fase 1</p>
+          <h2>Lógica continua como base do raciocínio</h2>
           <p>
-            A apresentação começa explicando lógica de programação como forma de
-            organizar raciocínio. Depois mostra os blocos fundamentais, conecta
-            esses blocos aos paradigmas de linguagens e fecha avaliando como as LLMs
-            ajudaram ou atrapalharam a construção.
+            A apresentação original permanece no portal porque lógica de programação
+            é a base para explicar entrada, regra, decisão e saída. A fase de bancos
+            adiciona a pergunta seguinte: onde os dados vivem depois que o algoritmo roda?
           </p>
         </div>
         <ol class="timeline">
           <li><strong>Entender</strong><span>problema, entrada, regras e saída.</span></li>
           <li><strong>Modelar</strong><span>variáveis, tipos, fluxos e funções.</span></li>
-          <li><strong>Comparar</strong><span>famílias de linguagens e casos reais.</span></li>
-          <li><strong>Documentar</strong><span>prompts, iterações e falhas possíveis.</span></li>
+          <li><strong>Persistir</strong><span>guardar o dado no modelo certo.</span></li>
           <li><strong>Defender</strong><span>explicar escolhas e responder perguntas.</span></li>
         </ol>
       </section>

@@ -1,1 +1,165 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fase 2 - Tipos de Bancos de Dados</title><link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="styles.css"></head><body><header class="topbar"><a class="brand" href="../index.html" aria-label="Página inicial"><span class="brand-mark">DB</span><span><strong>Fase 2</strong><small>Tipos de bancos de dados</small></span></a><nav class="nav-links" aria-label="Navegação da fase 2"><a href="ocidente/index.html">Ocidente/Codex</a><a href="oriente/index.html">Oriente/Qwen</a><a href="documentacao/index.html">Documentação</a><a href="prompts/index.html">Prompts</a><a href="comparacao/index.html">Comparação</a></nav></header><main><section class="hero portal-hero"><div class="hero-copy"><p class="section-label">Entrega HTML para GitHub Pages</p><h1>Tipos de bancos de dados, sem decorar nomes.</h1><p>Esta fase explica nove famílias de bancos de dados com analogias, cenários reais, limites e relação com IA. A pergunta principal não é “qual é o melhor banco?”, mas “qual banco responde melhor a este problema?”.</p><div class="hero-actions"><a class="button primary" href="ocidente/index.html">Abrir apresentação Ocidente</a><a class="button ghost" href="documentacao/index.html">Ver documentação</a></div></div><div class="db-hero-visual" aria-label="Mapa visual de bancos de dados"><div class="db-stack"><span>SQL: regras e transações</span><span>Documento: objetos flexíveis</span><span>Vetor: significado parecido</span><span>OLAP: análise de muitos dados</span></div></div></section><section class="wide-section"><p class="section-label">Mapa mental</p><h2>O banco certo depende da pergunta que o sistema faz</h2><p>Se o sistema pergunta “qual pedido pertence a qual cliente?”, SQL costuma brilhar. Se pergunta “quais documentos se parecem com esta pergunta?”, entra busca vetorial. Se pergunta “a latência subiu nos últimos cinco minutos?”, time-series resolve melhor.</p><div class="db-map"><article><strong>Integridade</strong><span>Relacional organiza regras, transações e consistência.</span></article><article><strong>Escala e flexibilidade</strong><span>NoSQL muda o desenho conforme acesso, volume e distribuição.</span></article><article><strong>IA e análise</strong><span>Search, vetor, time-series e OLAP aparecem em RAG, agentes e observabilidade.</span></article></div></section><section class="wide-section"><p class="section-label">Correção importante</p><h2>A versão Oriente não foi simulada</h2><p>A primeira implementação tratou a página Oriente como se já houvesse uma resposta real do Qwen. Isso foi corrigido: a área Oriente agora fica marcada como pendente de execução real, para não inventar resultado de outra LLM.</p></section><section class="quick-grid" aria-label="Áreas da fase de bancos"><article class="area-card accent-coral"><span class="icon-code" aria-hidden="true">C</span><h2>Ocidente/Codex</h2><p>Apresentação completa com as nove famílias, comparações 2 v 2 e evidências públicas.</p><a href="ocidente/index.html">Entrar</a></article><article class="area-card accent-teal"><span class="icon-code" aria-hidden="true">Q</span><h2>Oriente/Qwen</h2><p>Área honesta para execução futura do modelo oriental, sem simular resposta.</p><a href="oriente/index.html">Abrir</a></article><article class="area-card accent-violet"><span class="icon-code" aria-hidden="true">#</span><h2>Documentação</h2><p>Checklist do PDF, correções solicitadas, fontes e riscos de alucinação.</p><a href="documentacao/index.html">Ler</a></article><article class="area-card accent-gold"><span class="icon-code" aria-hidden="true">?</span><h2>Prompts</h2><p>Registro do prompt real usado e observação sobre o que ainda não foi enviado ao Qwen.</p><a href="prompts/index.html">Ver</a></article></section></main><footer class="site-footer"><span>Segunda fase adicionada sem remover a fase de lógica.</span><span>Conteúdo revisado após apontamentos do autor.</span></footer></body></html>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fase 2 - Tipos de Bancos de Dados</title>
+    <link rel="stylesheet" href="../assets/site.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="../index.html" aria-label="Página inicial">
+        <span class="brand-mark">DB</span>
+        <span><strong>Fase 2</strong><small>Tipos de bancos de dados</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação da fase 2">
+        <a href="ocidente/index.html">Ocidente/Codex</a>
+        <a href="oriente/index.html">Oriente/Qwen</a>
+        <a href="documentacao/index.html">Documentação</a>
+        <a href="prompts/index.html">Prompts</a>
+        <a href="comparacao/index.html">Comparação</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero portal-hero">
+        <div class="hero-copy">
+          <p class="section-label">Persistência de dados na prática</p>
+          <h1>Banco de dados é uma decisão de arquitetura.</h1>
+          <p>
+            A pergunta não é “qual banco está na moda?”. É: preciso de transação ACID,
+            busca textual, similaridade semântica, relações profundas, métricas temporais
+            ou análise histórica? Cada família existe porque responde uma pergunta diferente.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#matriz">Ver matriz de decisão</a>
+            <a class="button ghost" href="ocidente/index.html">Abrir apresentação completa</a>
+          </div>
+        </div>
+        <div class="db-hero-visual" aria-label="Mapa visual de bancos de dados">
+          <div class="db-stack">
+            <span>PostgreSQL: transação e regra</span>
+            <span>Redis: chave rápida e cache</span>
+            <span>Elasticsearch: texto e relevância</span>
+            <span>Qdrant/pgvector: significado</span>
+            <span>ClickHouse/BigQuery: análise histórica</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="wide-section">
+        <p class="section-label">Aplicação moderna</p>
+        <h2>Um sistema real usa mais de um tipo de banco</h2>
+        <p>
+          Em produção, a escolha raramente é “um banco para tudo”. Um e-commerce com IA pode usar PostgreSQL
+          para pedidos, Redis para carrinho, Elasticsearch para busca, vetores para RAG, Prometheus para métricas
+          e BigQuery para análise de negócio. O erro é forçar uma ferramenta a resolver todas as perguntas.
+        </p>
+        <div class="arch-flow" aria-label="Fluxo de aplicação com bancos especializados">
+          <article class="arch-step"><h3>Usuário</h3><p>Busca produto, faz login, compra e gera eventos.</p></article>
+          <article class="arch-step"><h3>Redis</h3><p>Cache, sessão e rate limit quando a consulta é por chave.</p></article>
+          <article class="arch-step"><h3>PostgreSQL</h3><p>Pedido, pagamento e estoque com consistência forte.</p></article>
+          <article class="arch-step"><h3>Search + Vetor</h3><p>Busca textual, RAG e recomendação por significado.</p></article>
+          <article class="arch-step"><h3>Time-Series</h3><p>Prometheus ou InfluxDB cuidam de telemetria, latência e alertas em tempo real.</p></article>
+          <article class="arch-step"><h3>OLAP</h3><p>BigQuery, Snowflake ou ClickHouse analisam histórico, BI e avaliação de modelos.</p></article>
+        </div>
+      </section>
+
+      <section class="wide-section" id="matriz">
+        <p class="section-label">Matriz de decisão</p>
+        <h2>Escolha pela pergunta que o sistema precisa responder</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Família</th>
+                <th>Produtos</th>
+                <th>Interface</th>
+                <th>Modelo mental</th>
+                <th>Onde brilha</th>
+                <th>Quando NÃO usar</th>
+                <th>IA moderna</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Relacional SQL</td><td>PostgreSQL, MySQL, Oracle</td><td>SQL</td><td>Tabelas e relações</td><td>ACID, joins, ERP, pedidos, pagamentos</td><td>Documento muito variável ou busca semântica</td><td>Metadados, avaliações, pgvector</td></tr>
+              <tr><td>Documento</td><td>MongoDB, Couchbase, Firestore</td><td>JSON APIs / SDKs</td><td>JSON/ficha flexível</td><td>Catálogo, perfil, CMS, app mobile</td><td>Financeiro com muitas regras cruzadas</td><td>Chunks, estados de agentes, payloads</td></tr>
+              <tr><td>Key-Value</td><td>Redis, DynamoDB, Memcached</td><td>Comandos / APIs</td><td>Chave leva direto ao valor</td><td>Cache, sessão, token, ranking</td><td>Relatórios, joins e filtros complexos</td><td>Cache de LLM, memória curta, rate limit</td></tr>
+              <tr><td>Wide-Column</td><td>Cassandra, ScyllaDB, HBase</td><td>CQL / APIs</td><td>Partições para escrita massiva</td><td>Mensagens, eventos, IoT, telemetria</td><td>Consulta ad hoc e transação complexa</td><td>Eventos e features históricas</td></tr>
+              <tr><td>Grafo</td><td>Neo4j, ArangoDB, Neptune</td><td>Cypher / Gremlin / SPARQL</td><td>Nós e arestas</td><td>Fraude, redes, dependências, recomendação</td><td>Dados tabulares simples</td><td>Knowledge graph para agentes e RAG</td></tr>
+              <tr><td>Time-Series</td><td>InfluxDB, TimescaleDB, Prometheus</td><td>PromQL / Flux / SQL</td><td>Medições no tempo</td><td>Métricas, sensores, alertas, latência</td><td>Cadastro geral ou dado eterno sem retenção</td><td>Observabilidade de modelos</td></tr>
+              <tr><td>Search</td><td>Elasticsearch, OpenSearch, Meilisearch</td><td>REST DSL / SDKs</td><td>Índice invertido e ranking</td><td>Busca textual, logs, documentação</td><td>Fonte transacional primária</td><td>RAG híbrido e busca lexical</td></tr>
+              <tr><td>Vetorial</td><td>Pinecone, Weaviate, Qdrant, pgvector</td><td>APIs / SQL pgvector</td><td>Embeddings próximos</td><td>Similaridade, RAG, recomendação semântica</td><td>Fatos exatos e transações</td><td>Recuperação semântica para LLMs</td></tr>
+              <tr><td>OLAP colunar</td><td>ClickHouse, BigQuery, Snowflake, DuckDB</td><td>SQL / BI connectors</td><td>Colunas para agregação</td><td>BI, histórico, experimentos, datasets</td><td>Login, pedido e atualização linha a linha</td><td>Feature engineering e avaliação</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="wide-section">
+        <p class="section-label">Resumo das nove famílias</p>
+        <h2>Cards para aprender sem sair desta página</h2>
+        <div class="family-snapshot-grid">
+          <article class="family-snapshot"><h3>Relacional SQL</h3><p><strong>Conceito:</strong> tabelas conectadas por chaves.</p><p><strong>Use:</strong> pedidos, pagamentos, estoque.</p><p><strong>Evite:</strong> busca vetorial ou documento sem formato.</p><div class="db-card-meta"><span>PostgreSQL, MySQL, Oracle</span><span>SQL</span></div></article>
+          <article class="family-snapshot"><h3>Documento</h3><p><strong>Conceito:</strong> objetos JSON flexíveis.</p><p><strong>Use:</strong> catálogo, perfil e CMS.</p><p><strong>Evite:</strong> regras relacionais profundas.</p><div class="db-card-meta"><span>MongoDB, Couchbase, Firestore</span><span>JSON APIs / SDKs</span></div></article>
+          <article class="family-snapshot"><h3>Key-Value</h3><p><strong>Conceito:</strong> chave aponta para valor.</p><p><strong>Use:</strong> cache, sessão e rate limit.</p><p><strong>Evite:</strong> consultas analíticas.</p><div class="db-card-meta"><span>Redis, DynamoDB, Memcached</span><span>Comandos / APIs</span></div></article>
+          <article class="family-snapshot"><h3>Wide-Column</h3><p><strong>Conceito:</strong> partições distribuídas.</p><p><strong>Use:</strong> eventos, mensagens e IoT.</p><p><strong>Evite:</strong> joins e consulta livre.</p><div class="db-card-meta"><span>Cassandra, ScyllaDB, HBase</span><span>CQL / APIs</span></div></article>
+          <article class="family-snapshot"><h3>Grafo</h3><p><strong>Conceito:</strong> nós ligados por arestas.</p><p><strong>Use:</strong> fraude, dependências e rede social.</p><p><strong>Evite:</strong> relatório colunar simples.</p><div class="db-card-meta"><span>Neo4j, ArangoDB, Neptune</span><span>Cypher / Gremlin</span></div></article>
+          <article class="family-snapshot"><h3>Time-Series</h3><p><strong>Conceito:</strong> medidas ao longo do tempo.</p><p><strong>Use:</strong> métricas, sensores e latência.</p><p><strong>Evite:</strong> labels infinitas como user_id.</p><div class="db-card-meta"><span>InfluxDB, TimescaleDB, Prometheus</span><span>PromQL / Flux / SQL</span></div></article>
+          <article class="family-snapshot"><h3>Search</h3><p><strong>Conceito:</strong> índice textual e relevância.</p><p><strong>Use:</strong> e-commerce, logs e suporte.</p><p><strong>Evite:</strong> pedido e pagamento.</p><div class="db-card-meta"><span>Elasticsearch, OpenSearch, Meilisearch</span><span>REST DSL / SDKs</span></div></article>
+          <article class="family-snapshot"><h3>Vetorial</h3><p><strong>Conceito:</strong> busca por similaridade.</p><p><strong>Use:</strong> RAG, agentes e recomendação.</p><p><strong>Evite:</strong> verdade transacional.</p><div class="db-card-meta"><span>Pinecone, Weaviate, Qdrant, pgvector</span><span>APIs / SQL</span></div></article>
+          <article class="family-snapshot"><h3>OLAP</h3><p><strong>Conceito:</strong> coluna para análise massiva.</p><p><strong>Use:</strong> BI, histórico e feature engineering.</p><p><strong>Evite:</strong> sistema transacional do usuário.</p><div class="db-card-meta"><span>ClickHouse, BigQuery, Snowflake, DuckDB</span><span>SQL</span></div></article>
+        </div>
+      </section>
+
+      <section class="wide-section">
+        <p class="section-label">Alerta sobre LLMs</p>
+        <div class="llm-warning">
+          <strong>Em bancos de dados, alucinação costuma parecer arquitetura.</strong>
+          <p>Um modelo pode dizer que “NoSQL escala melhor”, que “vetor resolve memória” ou que “Prometheus guarda qualquer evento”. A revisão humana precisa transformar essas frases em perguntas verificáveis: consistência, interface, cardinalidade, retenção e custo operacional.</p>
+        </div>
+      </section>
+
+      <section class="wide-section">
+        <p class="section-label">Perguntas melhores que slogans</p>
+        <h2>O que um engenheiro pergunta antes de escolher</h2>
+        <div class="checklist-grid">
+          <article class="warning-card"><strong>Preciso de ACID pleno?</strong><p>Se pagamento e estoque precisam confirmar juntos, relacional tende a ser a base.</p></article>
+          <article class="warning-card"><strong>Consistência eventual é aceitável?</strong><p>Eventos, métricas e feeds podem tolerar atraso; saldo financeiro normalmente não.</p></article>
+          <article class="warning-card"><strong>A consulta é por texto, relação ou significado?</strong><p>Texto pede search, relação pede grafo, significado pede vetor. São perguntas diferentes.</p></article>
+          <article class="warning-card"><strong>Qual é o custo operacional?</strong><p>Cassandra, Elasticsearch e warehouses escalam, mas exigem modelagem, monitoramento e governança.</p></article>
+        </div>
+      </section>
+
+      <section class="wide-section">
+        <p class="section-label">Lições aprendidas</p>
+        <h2>Descobertas que não cabem em lista de produtos</h2>
+        <ul class="lesson-list">
+          <li><strong>Banco vetorial não substitui banco transacional:</strong> Pinecone, Qdrant ou pgvector ajudam a achar contexto parecido, mas pedido, usuário e pagamento continuam precisando de fonte da verdade.</li>
+          <li><strong>Prometheus não é depósito infinito:</strong> alta cardinalidade em labels pode virar problema de memória e custo.</li>
+          <li><strong>NoSQL não é sinônimo de “melhor escala”:</strong> escala depende do padrão de acesso, partição, consistência e operação.</li>
+          <li><strong>Search e vetor se complementam:</strong> busca lexical acha termos exatos; vetor aproxima significado. RAG moderno costuma combinar os dois.</li>
+        </ul>
+      </section>
+
+      <section class="wide-section">
+        <p class="section-label">Correção importante</p>
+        <h2>A versão Oriente não foi simulada</h2>
+        <p>
+          A avaliação apontou corretamente que atribuir conteúdo a uma LLM oriental sem execução real seria um erro.
+          Esta fase mantém a área Oriente como pendente até haver prompt e resposta reais.
+        </p>
+      </section>
+
+      <section class="quick-grid" aria-label="Áreas da fase de bancos">
+        <article class="area-card accent-coral"><span class="icon-code" aria-hidden="true">C</span><h2>Ocidente/Codex</h2><p>Apresentação completa com as nove famílias, comparações 2 v 2 e evidências públicas.</p><a href="ocidente/index.html">Entrar</a></article>
+        <article class="area-card accent-teal"><span class="icon-code" aria-hidden="true">Q</span><h2>Oriente/Qwen</h2><p>Área honesta para execução futura do modelo oriental, sem simular resposta.</p><a href="oriente/index.html">Abrir</a></article>
+        <article class="area-card accent-violet"><span class="icon-code" aria-hidden="true">#</span><h2>Documentação</h2><p>Checklist do PDF, correções solicitadas, fontes e riscos de alucinação.</p><a href="documentacao/index.html">Ler</a></article>
+        <article class="area-card accent-gold"><span class="icon-code" aria-hidden="true">?</span><h2>Prompts</h2><p>Registro do prompt real usado e observação sobre o que ainda não foi enviado ao Qwen.</p><a href="prompts/index.html">Ver</a></article>
+      </section>
+    </main>
+
+    <footer class="site-footer"><span>Portal de bancos reforçado após avaliação técnica.</span><span>Conteúdo agora ensina mesmo antes do clique.</span></footer>
+  </body>
+</html>

@@ -1,18 +1,18 @@
 # Prompt 001 - Codex Planejamento
 
-Este é o prompt real enviado pelo autor para iniciar a fase de bancos de dados.
+Este é o prompt real enviado pelo autor para iniciar a fase de bancos de dados. Caminhos absolutos do ambiente local foram substituídos por placeholders `[PDF local]` para publicação no repositório.
 
 ```text
 Voce esta dentro do meu ambiente de trabalho de um desafio que to criando junto a solicitaçoes da area.
 
-Tenho um novo desafio, ele consiste em regras estabelecidas nesse pdf@c:\Users\dpfreitas\AppData\Roaming\Cursor\User\workspaceStorage\287d3809968d2581048d5ed353baecc1\pdfs\571c1716-1b9b-400f-bdf1-d9dc1d120f1e\desafio-tipos-bancos-de-dados 1 (1).pdf@c:\Users\dpfreitas\AppData\Roaming\Cursor\User\workspaceStorage\287d3809968d2581048d5ed353baecc1\pdfs\1018730c-5d8c-4beb-9e09-f2fe7144161e\desafio-tipos-bancos-de-dados 1 (1).pdf 
+Tenho um novo desafio, ele consiste em regras estabelecidas nesse pdf @[PDF local]/desafio-tipos-bancos-de-dados.pdf
 
 Vamos usar todo meu codigo para uma nova area para esse segundo desafio com bancos de dados, vamos manter toda estrutura atual, apenas iremos acrescentar o conteudo e os requisitos para alcansar o objetivo.
 
 Esse desafio segue quase a mesma proposta do primeiro que nos trouxe ate aqui.
 
-@c:\Users\dpfreitas\AppData\Roaming\Cursor\User\workspaceStorage\287d3809968d2581048d5ed353baecc1\pdfs\a4480c13-1af9-4a3d-bd15-def3c7ce061e\desafio-logica-llms.pdf deixo apenas como referencia para llm entender o contexto.
-para atender os requisitos do @c:\Users\dpfreitas\AppData\Roaming\Cursor\User\workspaceStorage\287d3809968d2581048d5ed353baecc1\pdfs\7944a5a5-d328-498b-9a0e-25f5a02b69f2\desafio-tipos-bancos-de-dados 1 (1).pdf 
+@[PDF local]/desafio-logica-llms.pdf deixo apenas como referencia para llm entender o contexto.
+para atender os requisitos do @[PDF local]/desafio-tipos-bancos-de-dados-requisitos.pdf
 
 O estilo de apresentaão é para o leitor pode entender o que o conteudo contem, mesmo nao sendo especialista, tem que ser didatico e compreensivel, utilizando outros cenarios para explicar algum conceito tecnico, mas importante em atender todos os temas proposto
 

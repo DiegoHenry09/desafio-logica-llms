@@ -169,3 +169,15 @@ exigem alta confiança sem muita revisão humana.
 - Rust Book ownership: https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html
 - TypeScript 1.0 announcement: https://devblogs.microsoft.com/typescript/announcing-typescript-1-0/
 - Modular Mojo manual: https://docs.modular.com/mojo/manual/
+
+
+## Correções inspiradas pela avaliação da fase 2 para a fase 1
+
+A mesma crítica aplicada ao portal de bancos foi reaplicada à primeira versão do primeiro desafio: a home e a apresentação de lógica não poderiam depender apenas de navegação bonita. Precisavam ensinar mais antes do clique.
+
+Correções aplicadas:
+
+- A home recebeu a seção `Lógica em uma tela`, com fundamentos, quando usar e quando evitar.
+- A home recebeu resumo de linguagens em contexto, com família, ecossistema, onde brilha e anti-padrão.
+- A apresentação `ocidente/index.html` recebeu slides de matriz rápida, decisão de linguagem e riscos de LLM em lógica.
+- Foram registrados alertas sobre código didático que não roda, complexidade inventada e recomendação de linguagem por moda.
