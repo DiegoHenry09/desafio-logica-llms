@@ -12,6 +12,8 @@ Neste repositório:
 - Oriente/Qwen: apresentação didática criada a partir da resposta real do Qwen
   local no LM Studio, com revisão humana e seção crítica.
 - Portal: navegação para apresentações, documentação, prompts e comparação.
+- Fase 2: a área `bancos-de-dados/` preserva esta entrega e adiciona o desafio
+  sobre famílias de bancos de dados com documentação própria.
 
 ## Iterações
 

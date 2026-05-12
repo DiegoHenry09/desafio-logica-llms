@@ -1,7 +1,7 @@
 # Desafio Lógica com LLMs
 
-Entrega estática em HTML/CSS para o desafio de trainee sobre lógica de programação,
-panorama de linguagens e comparação prática entre duas LLMs.
+Entrega estática em HTML/CSS para os desafios de trainee sobre lógica de programação,
+tipos de bancos de dados e comparação prática entre duas LLMs.
 
 ## Link principal
 
@@ -25,6 +25,8 @@ O arquivo de entrada é `index.html`.
 - `comparacao/index.html`: comparação final entre os processos observados.
 - `processo.md`: registro textual das iterações, limitações e veredito.
 - `referencia/desafio-logica-llms.pdf`: PDF de referência do desafio.
+- `bancos-de-dados/`: segunda fase do desafio, com portal, apresentações
+  Ocidente/Oriente, documentação, prompts, comparação e processo próprios.
 
 ## Status
 
@@ -32,6 +34,7 @@ O arquivo de entrada é `index.html`.
 - Oriente/Qwen: pronto com saída real documentada e revisada.
 - Prompts: registrados.
 - Comparação: pronta, baseada no processo observado.
+- Fase 2/Bancos de Dados: pronta em área separada.
 - GitHub Pages: preparado para publicar pela raiz do projeto.
 
 ## Observação importante
