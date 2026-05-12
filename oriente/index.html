@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Oriente/Qwen - Lógica de Programação</title>
+    <link rel="stylesheet" href="../assets/site.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="qwen-body">
+    <header class="topbar">
+      <a class="brand" href="../index.html" aria-label="Página inicial">
+        <span class="brand-mark">Q</span>
+        <span>
+          <strong>Oriente/Qwen</strong>
+          <small>Aula didática + auditoria do processo</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação">
+        <a href="../ocidente/index.html">Ocidente</a>
+        <a href="#didatica">Aula</a>
+        <a href="#processo-qwen">Processo</a>
+        <a href="../prompts/index.html">Prompts</a>
+        <a href="../comparacao/index.html">Comparação</a>
+      </nav>
+    </header>
+
+    <main class="qwen-deck">
+      <section class="qwen-slide qwen-cover" id="inicio">
+        <div>
+          <span class="status done">Resposta real documentada</span>
+          <p class="section-label">Versão Oriente - Qwen local</p>
+          <h1>Lógica de programação com Qwen</h1>
+          <p>
+            Esta apresentação preserva o mérito do Qwen como apoio didático,
+            mas corrige fatos antes de ensinar. A primeira parte é conteúdo; a
+            segunda mostra o processo real, seus acertos e limites.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#didatica">Começar aula</a>
+            <a class="button ghost" href="#processo-qwen">Ver auditoria</a>
+          </div>
+        </div>
+        <aside class="setup-card">
+          <h2>Setup observado</h2>
+          <ul>
+            <li><strong>Modelo:</strong> qwen/qwen3.5-9b</li>
+            <li><strong>Ambiente:</strong> LM Studio local</li>
+            <li><strong>Contexto:</strong> 15000 tokens</li>
+            <li><strong>Memória:</strong> 10.37 GB / 32 GB</li>
+            <li><strong>Configuração:</strong> sem ajustes customizados</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="qwen-slide" id="didatica">
+        <p class="slide-tag">Parte 1 - Conteúdo didático corrigido</p>
+        <h2>O que é lógica de programação?</h2>
+        <p>
+          Lógica de programação é organizar uma solução em passos claros:
+          entender a entrada, aplicar regras, tomar decisões e produzir uma saída
+          verificável.
+        </p>
+        <div class="qwen-formula">
+          <span>problema</span>
+          <strong>+</strong>
+          <span>dados</span>
+          <strong>+</strong>
+          <span>regras</span>
+          <strong>=</strong>
+          <span>algoritmo</span>
+        </div>
+      </section>
+
+      <section class="qwen-slide">
+        <p class="slide-tag">Fundamentos</p>
+        <h2>Variáveis e tipos</h2>
+        <div class="qwen-two">
+          <article>
+            <h3>Variáveis</h3>
+            <p>
+              São nomes dados a valores que o algoritmo precisa lembrar. Um bom
+              nome explica a intenção do dado.
+            </p>
+            <pre><code>saldo = 1500.00
+cliente_ativo = True
+nome = "Ana"</code></pre>
+          </article>
+          <article>
+            <h3>Tipos</h3>
+            <p>
+              Tipos ajudam a separar números, textos, booleanos e coleções. Eles
+              reduzem confusão e deixam erros mais visíveis.
+            </p>
+            <ul>
+              <li>Número: idade, preço, quantidade.</li>
+              <li>Texto: nome, e-mail, descrição.</li>
+              <li>Booleano: verdadeiro ou falso.</li>
+              <li>Coleções: listas e mapas.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="qwen-slide">
+        <p class="slide-tag">Fluxo</p>
+        <h2>Estruturas de controle</h2>
+        <p>
+          Condicionais escolhem caminhos. Laços repetem tarefas. São as peças que
+          fazem o algoritmo reagir a situações diferentes.
+        </p>
+        <div class="qwen-two">
+          <pre><code>if saldo &gt;= 100:
+    print("Compra aprovada")
+else:
+    print("Saldo insuficiente")</code></pre>
+          <div class="flow-card compact">
+            <div class="flow-step teal">entrada</div>
+            <div class="flow-step coral">condição</div>
+            <div class="flow-row">
+              <span>sim</span>
+              <span>não</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="qwen-slide">
+        <p class="slide-tag">Modularização</p>
+        <h2>Funções e recursão</h2>
+        <div class="qwen-two">
+          <article>
+            <h3>Funções</h3>
+            <p>
+              Agrupam uma ação com nome, parâmetros e retorno. Isso evita
+              repetição e facilita testes.
+            </p>
+            <pre><code>def calcular_media(notas):
+    return sum(notas) / len(notas)</code></pre>
+          </article>
+          <article>
+            <h3>Recursão</h3>
+            <p>
+              Uma função chama a si mesma com um problema menor. Ela precisa de
+              um caso base para parar.
+            </p>
+            <pre><code>def fatorial(n):
+    if n &lt;= 1:
+        return 1
+    return n * fatorial(n - 1)</code></pre>
+          </article>
+        </div>
+      </section>
+
+      <section class="qwen-slide">
+        <p class="slide-tag">Organização e eficiência</p>
+        <h2>Estruturas de dados e complexidade</h2>
+        <div class="mini-grid">
+          <article><strong>Lista</strong><span>coleção ordenada de itens.</span></article>
+          <article><strong>Mapa</strong><span>busca por chave e valor.</span></article>
+          <article><strong>Pilha</strong><span>último a entrar, primeiro a sair.</span></article>
+          <article><strong>Fila</strong><span>primeiro a entrar, primeiro a sair.</span></article>
+        </div>
+        <p>
+          Complexidade usa ideias como O(1), O(n) e O(n²) para estimar crescimento
+          quando a entrada aumenta. Não é cronômetro: é previsão de escala.
+        </p>
+      </section>
+
+      <section class="qwen-slide">
+        <p class="slide-tag">Panorama</p>
+        <h2>Linguagens escolhidas</h2>
+        <div class="language-cards">
+          <article>
+            <h3>Java</h3>
+            <p>OO clássica para sistemas corporativos, APIs, bancos e aplicações grandes na JVM.</p>
+            <span>Curiosidade: popularizou a ideia “write once, run anywhere”.</span>
+          </article>
+          <article>
+            <h3>Haskell</h3>
+            <p>Funcional pura, com tipos fortes e foco em funções sem efeitos colaterais.</p>
+            <span>Origem: esforço acadêmico/comunitário, não obra de uma única universidade.</span>
+          </article>
+          <article>
+            <h3>Python</h3>
+            <p>Scripting e multiparadigma, usado em automação, dados, IA, ensino e backends.</p>
+            <span>O nome vem de Monty Python's Flying Circus, conforme a documentação oficial.</span>
+          </article>
+          <article>
+            <h3>Rust</h3>
+            <p>Sistemas com performance e segurança de memória via ownership e borrow checker.</p>
+            <span>Não é “manual” como C/C++; o compilador verifica regras de memória.</span>
+          </article>
+          <article>
+            <h3>TypeScript</h3>
+            <p>JavaScript com tipos, útil para frontends, Node.js e apps mantidos por times.</p>
+            <span>Primeira versão pública 0.8 em 2012; 1.0 em 2014.</span>
+          </article>
+          <article>
+            <h3>Mojo</h3>
+            <p>Linguagem da Modular para código de alta performance em CPUs e GPUs, próxima ao ecossistema Python.</p>
+            <span>Precisa de revisão contínua porque ainda evolui rapidamente.</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="qwen-slide">
+        <p class="slide-tag">Comparação prática</p>
+        <h2>Linguagens 2 vs 2</h2>
+        <div class="duel-grid">
+          <article class="duel-card">
+            <header><span>Python</span><span>vs</span><span>Java</span></header>
+            <div class="duel-body">
+              <div class="duel-side">
+                <strong>Python melhor</strong>
+                <p>para automação, dados e protótipos rápidos. Ponto contra: menos rígido para sistemas grandes.</p>
+              </div>
+              <div class="duel-side">
+                <strong>Java melhor</strong>
+                <p>para backends corporativos e contratos fortes. Ponto contra: mais verboso para tarefas simples.</p>
+              </div>
+            </div>
+          </article>
+          <article class="duel-card">
+            <header><span>Rust</span><span>vs</span><span>TypeScript</span></header>
+            <div class="duel-body">
+              <div class="duel-side">
+                <strong>Rust melhor</strong>
+                <p>para performance, segurança de memória e sistemas. Ponto contra: curva de aprendizado alta.</p>
+              </div>
+              <div class="duel-side">
+                <strong>TypeScript melhor</strong>
+                <p>para web, apps e times JavaScript. Ponto contra: não é linguagem de baixo nível.</p>
+              </div>
+            </div>
+          </article>
+          <article class="duel-card">
+            <header><span>Haskell</span><span>vs</span><span>Mojo</span></header>
+            <div class="duel-body">
+              <div class="duel-side">
+                <strong>Haskell melhor</strong>
+                <p>para pensamento funcional e tipos fortes. Ponto contra: menos prático para IA de alta performance.</p>
+              </div>
+              <div class="duel-side">
+                <strong>Mojo melhor</strong>
+                <p>para experimentar performance no ecossistema de IA. Ponto contra: ecossistema novo e instável.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="qwen-slide" id="processo-qwen">
+        <p class="slide-tag">Parte 2 - Processo real</p>
+        <h2>Como o Qwen foi usado</h2>
+        <div class="qwen-two">
+          <article>
+            <h3>Entrada dada ao modelo</h3>
+            <p>
+              O PDF do desafio e a pasta do projeto foram usados como referência.
+              O pedido foi gerar roteiro didático, não necessariamente código.
+            </p>
+          </article>
+          <article>
+            <h3>Limite observado</h3>
+            <p>
+              Quando foi pedido código, a resposta ficou longa e estourou limites
+              de contexto, mostrando que o modelo local era mais útil como apoio
+              textual do que como executor completo de frontend.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="qwen-slide">
+        <p class="slide-tag">Prompt 1</p>
+        <h2>Resposta inicial do Qwen</h2>
+        <div class="qwen-two">
+          <article>
+            <h3>O que entregou bem</h3>
+            <ul>
+              <li>Roteiro didático com lógica, fundamentos e linguagens.</li>
+              <li>Exemplos simples de variáveis, if/else e fatorial.</li>
+              <li>Seção de riscos e sensação de uso.</li>
+              <li>Boa estrutura para iniciar uma apresentação.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Problema de formato</h3>
+            <p>
+              O pedido era cerca de 12 a 16 slides, mas a resposta trouxe 20.
+              Isso não invalida o material, mas exigiu curadoria para caber na
+              apresentação.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="qwen-slide">
+        <p class="slide-tag">Prompt 2</p>
+        <h2>Revisão crítica</h2>
+        <p>
+          O segundo prompt pediu que o próprio modelo revisasse erros factuais,
+          exageros e afirmações inseguras. Essa etapa foi útil porque o Qwen
+          identificou problemas importantes, mas ainda precisou de revisão humana.
+        </p>
+        <div class="mini-grid three">
+          <article><strong>Acertou</strong><span>reconheceu que Mojo não era da Meta.</span></article>
+          <article><strong>Corrigiu</strong><span>removeu afirmações de precisão sem evidência.</span></article>
+          <article><strong>Ainda falhou</strong><span>tratou Python/Monty Python como “teoria comum”.</span></article>
+        </div>
+      </section>
+
+      <section class="qwen-slide">
+        <p class="slide-tag">Onde o Qwen errou</p>
+        <h2>Erros factuais e afirmações inseguras</h2>
+        <div class="audit-list">
+          <article>
+            <h3>Mojo</h3>
+            <p>Erro: disse que foi desenvolvido pela Meta. Correção: Mojo é da Modular.</p>
+          </article>
+          <article>
+            <h3>Haskell</h3>
+            <p>Erro: reduziu a origem a Oxford e depois a Glasgow. Correção: esforço acadêmico/comunitário.</p>
+          </article>
+          <article>
+            <h3>Python</h3>
+            <p>Erro na revisão: chamou Monty Python de “teoria comum”. Correção: é documentado oficialmente.</p>
+          </article>
+          <article>
+            <h3>Rust</h3>
+            <p>Risco: “gerenciamento manual” pode sugerir C/C++. Correção: ownership e borrow checker.</p>
+          </article>
+          <article>
+            <h3>Comparação de LLMs</h3>
+            <p>Erro: sugeriu “mais preciso” ou “menos alucinações” sem benchmark. Correção: comparar só o observado.</p>
+          </article>
+          <article>
+            <h3>Contaminação de contexto</h3>
+            <p>Problema: apareceu “Nota do QA Copilot” e referência a outro projeto. Correção: registrar como ruído.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="qwen-slide">
+        <p class="slide-tag">Prompt 3</p>
+        <h2>Tentativa de código do Qwen</h2>
+        <p>
+          Quando foi solicitado código, o Qwen começou a gerar uma estrutura HTML
+          extensa e sugeriu Reveal.js, uma dependência externa. O projeto final
+          manteve HTML/CSS próprio para cumprir a entrega estática simples.
+        </p>
+        <pre><code>&lt;a href="ocidente/index.html"&gt;Ocidente/Codex&lt;/a&gt;
+&lt;a href="oriente/index.html"&gt;Oriente/Qwen&lt;/a&gt;
+&lt;a href="comparacao/index.html"&gt;Comparação&lt;/a&gt;</code></pre>
+        <p>
+          Resultado para o usuário: essas três linhas criam links de navegação
+          entre as páginas, desde que os arquivos existam nos caminhos indicados.
+        </p>
+      </section>
+
+      <section class="qwen-slide">
+        <p class="slide-tag">Síntese honesta</p>
+        <h2>Sensação de trabalhar com Qwen local</h2>
+        <div class="qwen-two">
+          <article>
+            <h3>Pontos bons</h3>
+            <ul>
+              <li>Estruturou rapidamente uma apresentação didática.</li>
+              <li>Seguiu bem o pedido de revisar criticamente a própria resposta.</li>
+              <li>Gerou exemplos simples úteis para trainees.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Limitações reais</h3>
+            <ul>
+              <li>Errou fatos específicos.</li>
+              <li>Excedeu a quantidade pedida de slides.</li>
+              <li>Misturou contexto externo na resposta.</li>
+              <li>Teve dificuldade quando a tarefa virou geração longa de código.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="qwen-slide qwen-finish">
+        <p class="slide-tag">Conclusão</p>
+        <h2>O Qwen foi útil, mas precisou de revisão humana</h2>
+        <p>
+          A versão Oriente mostra que uma LLM local menor pode ajudar a organizar
+          conteúdo e acelerar o roteiro. Mas a entrega final só fica confiável
+          quando os fatos são validados, os excessos são cortados e os erros são
+          documentados com honestidade.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="../ocidente/index.html">Comparar com Ocidente</a>
+          <a class="button ghost" href="../comparacao/index.html">Abrir comparação final</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

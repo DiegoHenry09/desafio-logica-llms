@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prompts Usados</title>
+    <link rel="stylesheet" href="../assets/site.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="../index.html" aria-label="Página inicial">
+        <span class="brand-mark">?</span>
+        <span>
+          <strong>Prompts</strong>
+          <small>Simulação de conversa com LLMs</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação">
+        <a href="../ocidente/index.html">Ocidente</a>
+        <a href="../oriente/index.html">Oriente</a>
+        <a href="../documentacao/index.html">Documentação</a>
+        <a href="../comparacao/index.html">Comparação</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-title">
+        <p class="section-label">Memória do processo</p>
+        <h1>Prompts como conversa de LLM</h1>
+        <p>
+          Esta página mostra o fluxo como uma conversa: pedido do usuário,
+          resposta do modelo, aproveitamento e observações críticas. Os arquivos
+          Markdown continuam preservados como material bruto/auditável.
+        </p>
+      </section>
+
+      <section class="chat-shell" aria-label="Chat do Codex">
+        <div class="chat-header">
+          <div>
+            <span class="status done">Ocidente</span>
+            <h2>Conversa com Codex</h2>
+          </div>
+          <a href="ocidente/prompt-001-codex-planejamento.md">Ver prompt bruto 001</a>
+        </div>
+
+        <article class="chat-message user">
+          <span>Usuário</span>
+          <p>
+            “Leia o PDF, estruture as pastas conforme os critérios e me ajude a
+            arquitetar uma apresentação HTML Ocidente, sem esquecer pontos
+            importantes.”
+          </p>
+        </article>
+        <article class="chat-message assistant">
+          <span>Codex</span>
+          <p>
+            Leu o PDF, identificou os entregáveis: duas apresentações HTML,
+            conteúdo técnico, panorama por famílias, documentação de prompts,
+            iterações, erros e sensação de uso. Propôs um repositório único com
+            portal inicial.
+          </p>
+          <ul>
+            <li>Aproveitamento: arquitetura aprovada.</li>
+            <li>Ajuste humano: Oriente/Qwen ficaria no mesmo projeto.</li>
+            <li>Risco controlado: não simular resposta do Qwen.</li>
+          </ul>
+        </article>
+
+        <article class="chat-message user">
+          <span>Usuário</span>
+          <p>
+            “Implemente o plano: portal, Ocidente completo, Oriente preparado,
+            documentação, prompts, comparação e README.”
+          </p>
+        </article>
+        <article class="chat-message assistant">
+          <span>Codex</span>
+          <p>
+            Gerou a entrega HTML/CSS, criou a apresentação Ocidente, preparou o
+            fluxo de documentação e deixou a base para a comparação com Qwen.
+          </p>
+          <a href="ocidente/prompt-002-codex-implementacao.md">Ver prompt bruto 002</a>
+        </article>
+      </section>
+
+      <section class="chat-shell qwen-chat" aria-label="Chat do Qwen">
+        <div class="chat-header">
+          <div>
+            <span class="status done">Oriente</span>
+            <h2>Conversa com Qwen local</h2>
+          </div>
+          <a href="oriente/prompt-001-qwen-roteiro.md">Ver prompt bruto 001</a>
+        </div>
+
+        <article class="chat-message user">
+          <span>Usuário</span>
+          <p>
+            “Você será usado como a LLM oriental. Gere um roteiro didático de 12
+            a 16 slides sobre lógica de programação e panorama de linguagens.”
+          </p>
+        </article>
+        <article class="chat-message assistant">
+          <span>Qwen</span>
+          <p>
+            Retornou um roteiro com lógica, variáveis, tipos, controle, funções,
+            recursão, estruturas de dados, complexidade e linguagens. Também
+            incluiu riscos e sensação de uso.
+          </p>
+          <ul>
+            <li>Ponto bom: estrutura didática aproveitável.</li>
+            <li>Falha: trouxe 20 slides, acima do limite pedido.</li>
+            <li>Falha: atribuiu Mojo à Meta.</li>
+            <li>Ruído: apareceu “Nota do QA Copilot”.</li>
+          </ul>
+        </article>
+
+        <article class="chat-message user">
+          <span>Usuário</span>
+          <p>
+            “Revise criticamente sua resposta. Não tente defender. Corrija Mojo,
+            Haskell, Rust e comparações sem evidência.”
+          </p>
+        </article>
+        <article class="chat-message assistant">
+          <span>Qwen</span>
+          <p>
+            Reconheceu erros e removeu parte das afirmações inseguras. A revisão
+            foi útil, mas ainda precisou de curadoria humana.
+          </p>
+          <ul>
+            <li>Acertou: Mojo não era da Meta.</li>
+            <li>Ainda inseguro: reduziu Haskell a uma origem única.</li>
+            <li>Ainda inseguro: tratou Monty Python como “teoria comum”.</li>
+            <li>Correção final: comparação só pelo processo observado.</li>
+          </ul>
+          <a href="oriente/prompt-002-qwen-revisao.md">Ver prompt bruto 002</a>
+        </article>
+
+        <article class="chat-message user">
+          <span>Usuário</span>
+          <p>“Agora gere os códigos HTML com todos os pontos para apresentar.”</p>
+        </article>
+        <article class="chat-message assistant">
+          <span>Qwen</span>
+          <p>
+            Começou a gerar estrutura de HTML/CSS e sugeriu Reveal.js, mas a
+            resposta ficou longa e encontrou limite de contexto. O trecho de
+            navegação foi documentado na apresentação Oriente.
+          </p>
+          <pre><code>&lt;a href="ocidente/index.html"&gt;Ocidente/Codex&lt;/a&gt;
+&lt;a href="oriente/index.html"&gt;Oriente/Qwen&lt;/a&gt;
+&lt;a href="comparacao/index.html"&gt;Comparação&lt;/a&gt;</code></pre>
+          <a href="oriente/prompt-003-qwen-codigo.md">Ver prompt bruto 003</a>
+        </article>
+      </section>
+
+      <section class="wide-section">
+        <p class="section-label">Leitura para apresentar</p>
+        <h2>O que essa página prova</h2>
+        <p>
+          Os prompts foram usados em ordem, houve mais de uma iteração, os erros
+          foram registrados e a sensação de uso foi documentada. Isso atende à
+          parte do PDF que diz que o processo também conta como aprendizado.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Chat visual para apresentação.</span>
+      <span>Markdown mantido como evidência auditável.</span>
+    </footer>
+  </body>
+</html>

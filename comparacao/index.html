@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Comparação Codex vs Qwen</title>
+    <link rel="stylesheet" href="../assets/site.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="../index.html" aria-label="Página inicial">
+        <span class="brand-mark">=</span>
+        <span>
+          <strong>Comparação</strong>
+          <small>Processo observado, sem benchmark</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação">
+        <a href="../ocidente/index.html">Ocidente</a>
+        <a href="../oriente/index.html">Oriente</a>
+        <a href="../documentacao/index.html">Documentação</a>
+        <a href="../prompts/index.html">Prompts</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-title">
+        <p class="section-label">Avaliação crítica</p>
+        <h1>Comparação entre Codex e Qwen local</h1>
+        <p>
+          Esta comparação não afirma que um modelo “alucina menos” ou é “mais
+          preciso”. Ela registra o que aconteceu neste projeto: Codex editou o
+          frontend no VS Code; Qwen local gerou conteúdo textual e exigiu revisão.
+        </p>
+      </section>
+
+      <section class="wide-section">
+        <h2>Quadro comparativo observado</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Critério</th>
+                <th>Ocidente/Codex</th>
+                <th>Oriente/Qwen</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Status</td>
+                <td><span class="status done">editou arquivos e montou a entrega</span></td>
+                <td><span class="status done">conteúdo real integrado e revisado</span></td>
+              </tr>
+              <tr>
+                <td>Papel no projeto</td>
+                <td>Arquitetura, HTML/CSS, documentação, navegação e validação local.</td>
+                <td>Roteiro didático, autocrítica e tentativa de gerar código.</td>
+              </tr>
+              <tr>
+                <td>Ambiente</td>
+                <td>Codex no VS Code, com acesso aos arquivos do projeto.</td>
+                <td>LM Studio local, modelo qwen/qwen3.5-9b, contexto 15000.</td>
+              </tr>
+              <tr>
+                <td>Precisão factual</td>
+                <td>Conteúdo revisado com fontes oficiais antes de entrar nos slides.</td>
+                <td>Gerou erros sobre Mojo, Haskell, Python e comparações de modelos.</td>
+              </tr>
+              <tr>
+                <td>Limitações observadas</td>
+                <td>Também exige direção e revisão humana para não superproduzir ou assumir demais.</td>
+                <td>Excesso de slides, contaminação de contexto e limite ao gerar código longo.</td>
+              </tr>
+              <tr>
+                <td>Melhor uso neste desafio</td>
+                <td>Implementação e organização da entrega final.</td>
+                <td>Rascunho de conteúdo e comparação crítica do processo local.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <article class="content-card">
+          <h2>O que aprendemos</h2>
+          <ul>
+            <li>LLM ajuda a acelerar estrutura, mas não substitui validação.</li>
+            <li>Modelo local pode ser útil mesmo com limitações de contexto.</li>
+            <li>Erros devem ser documentados como parte da aprendizagem.</li>
+            <li>Comparação honesta vale mais que declarar um vencedor.</li>
+          </ul>
+        </article>
+        <article class="content-card">
+          <h2>Conclusão de apresentação</h2>
+          <p>
+            Codex foi mais útil para executar no projeto. Qwen foi útil para
+            gerar roteiro e provocar revisão crítica. A qualidade final veio da
+            combinação: geração assistida, validação humana e documentação clara.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Comparação baseada no processo observado.</span>
+      <span>Sem benchmark estatístico entre modelos.</span>
+    </footer>
+  </body>
+</html>
